@@ -30,3 +30,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 
 /* Ver.8.3 programming */
 .programming-tile{background:#e5f5f1;color:#17665c;border:2px solid #78b8aa}.home-mode .programming-tile{grid-column:1/-1}.home-mode .programming-tile strong{font-size:clamp(18px,3.2vw,27px)}
+
+/* Ver.8.4 robot game */
+.robot-instruction,.robot-status{text-align:center;font-weight:bold;margin:8px 0}.robot-board{display:grid;gap:4px;max-width:340px;margin:8px auto}.robot-cell{aspect-ratio:1;display:flex;align-items:center;justify-content:center;background:#e8f6ef;border:2px solid #a2cdb9;border-radius:8px;font-size:clamp(22px,5vw,36px)}.robot-wall{background:#eadbd2;border-color:#c5a896}.robot-command-line{min-height:48px;background:white;border:2px solid #78b8aa;border-radius:12px;padding:8px;text-align:center;font-size:22px;overflow-wrap:anywhere}.robot-controls,.robot-actions{display:flex;justify-content:center;gap:8px;margin:8px 0;flex-wrap:wrap}.robot-arrow{font-size:30px;min-width:55px;padding:8px 16px;background:#dceeff;color:#205b99}.robot-actions .small{padding:8px 12px}.robot-status{min-height:28px;color:#17665c}@media(orientation:landscape) and (max-height:850px){.robot-board{max-width:230px}.robot-cell{font-size:24px}.robot-arrow{font-size:25px;padding:5px 14px}}
