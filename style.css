@@ -18,3 +18,6 @@ main.quiz-mode{padding:8px 16px} .quiz-mode header button{padding:7px 12px} .qui
 
 /* Ver.7.7: paired mascots */
 .brand-dog{width:clamp(85px,21vw,185px);height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:18px;flex-shrink:0}.brand-words{min-width:0}.brand-body{gap:10px}.home-mode .brand h1{font-size:clamp(24px,5.5vw,56px)}@media(max-width:600px){.brand-cat,.brand-dog{width:clamp(45px,15vw,85px)}.brand-body{gap:3px}.home-mode .brand h1{font-size:clamp(19px,5.5vw,32px)}}@media(orientation:landscape) and (max-height:850px){.home-mode .brand-cat,.home-mode .brand-dog{width:clamp(65px,17vh,145px)}}
+
+/* Ver.7.9: centered compact tagline */
+.home-mode .brand-top{display:flex;justify-content:center;align-items:center;gap:0;width:100%;margin:0 0 4px;padding:0}.home-mode .brand-top .tagline{display:block;width:100%;text-align:center;margin:0;padding:0;letter-spacing:normal}
