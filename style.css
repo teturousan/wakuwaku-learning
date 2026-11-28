@@ -36,3 +36,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 
 /* Ver.8.5: consistent subject tiles */
 .programming-tile{background:#e2effa;color:#285b83;border:0}.puzzle-tile{background:#fce4f3;color:#943d75}.home-mode .programming-tile{--edge:#80a9ce;background:linear-gradient(#edf7ff,#d1e6fa)}.home-mode .puzzle-tile{--edge:#ce8eb6;background:linear-gradient(#fff1fa,#f5d5e9)}.home-mode .programming-tile,.home-mode .puzzle-tile{grid-column:auto;min-width:0}.home-mode .programming-tile .subject-text,.home-mode .puzzle-tile .subject-text{min-width:0;overflow-wrap:anywhere}.puzzle-grid{display:grid;gap:8px;max-width:340px;margin:12px auto}.puzzle-cell{min-width:0;aspect-ratio:1;padding:4px;font-size:clamp(24px,6vw,42px);background:#fff1fa;border:2px solid #ce8eb6}.puzzle-cell:disabled{opacity:.5}@media(orientation:landscape) and (max-height:850px){.puzzle-grid{max-width:260px;gap:5px}.puzzle-cell{font-size:30px}}
+
+/* Ver.8.6 copyright footer */
+.home-copyright{text-align:center;color:#64748b;font-size:11px;line-height:1.5;margin:12px 0 2px;padding:0 4px;font-weight:normal}
