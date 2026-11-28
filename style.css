@@ -41,3 +41,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 .home-copyright{text-align:center;color:#64748b;font-size:11px;line-height:1.5;margin:12px 0 2px;padding:0 4px;font-weight:normal}
 
 .visual-math{display:flex;align-items:center;justify-content:center;gap:10px;margin:4px auto;flex-wrap:wrap}.visual-group{display:flex;flex-wrap:wrap;gap:5px;max-width:180px;justify-content:center}.visual-dot{display:inline-block;width:16px;height:16px;border-radius:50%;background:#e56c6c;border:1px solid #ae4444}.visual-dot.second{background:#70b6e9;border-color:#397eac}.visual-plus{font-size:24px;font-weight:bold}.visual-arrow{font-size:20px;color:#285b83;background:#e2effa;border-radius:5px;padding:1px 5px}
+
+/* Ver.8.15: separate robot action buttons */
+#app .robot-run,#app .robot-next-stage{display:block;width:100%;box-sizing:border-box;position:static;line-height:1.4;min-height:48px}#app .robot-run{margin:12px 0 0}#app .robot-next-stage{margin:20px 0 12px}
