@@ -53,3 +53,5 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 .analysis-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.analysis-grid .panel{text-align:center}.analysis-grid strong{font-size:24px}.report-content p{white-space:pre-wrap}@media print{body.report-print *{visibility:hidden}body.report-print .report-content,body.report-print .report-content *{visibility:visible}body.report-print .report-content{position:absolute;left:0;top:0;width:100%;margin:0;border:0;box-shadow:none;background:white;color:black}body.report-print{background:white}}
 
 #app .facility-label{text-align:center;color:#475569;font-size:14px;margin:4px 0}
+
+.learning-radar{display:block;width:100%;max-width:460px;margin:auto;background:#fff;border-radius:12px}.radar-panel{max-width:600px;margin:auto}.bulk-row{display:flex;align-items:center;gap:12px;padding:12px;border-bottom:1px solid #ddd}.bulk-row input{width:22px;height:22px}
