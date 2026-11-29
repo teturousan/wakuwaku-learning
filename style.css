@@ -123,3 +123,6 @@ header #coins:not(:empty){font-size:16px;font-weight:bold}
 .quiz-mode header #coins:not(:empty){font-size:clamp(20px,5.6vw,26px);font-weight:800;line-height:1.2}
 
 body.custom-learning-font button,body.custom-learning-font input,body.custom-learning-font select,body.custom-learning-font textarea{font-family:inherit}
+
+/* Home programming label: 2pt smaller */
+.home-mode .tile.programming-tile .subject-text{font-size:calc(clamp(18px,3vw,27px) - 2pt);white-space:nowrap;overflow-wrap:normal}
