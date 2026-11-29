@@ -59,3 +59,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 .brand-preview{display:block;max-width:160px;max-height:90px;object-fit:contain;margin:8px auto}.brand-preview[hidden]{display:none}
 
 .perfect-party{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:9999}.party-popper{position:absolute;top:60%;font-size:clamp(40px,9vw,90px);animation:party-pop .55s ease-out both}.party-left{left:1%}.party-right{right:1%;transform:scaleX(-1)}.party-piece{position:absolute;width:9px;height:15px;opacity:0;animation:party-flight 1.8s ease-out both}@keyframes party-flight{0%{opacity:1;transform:translate(0,0) rotate(0)}45%{opacity:1;transform:translate(var(--px),var(--py)) rotate(var(--spin))}100%{opacity:0;transform:translate(var(--px),var(--fall)) rotate(var(--spin))}}@keyframes party-pop{0%{opacity:0}20%,70%{opacity:1}100%{opacity:0}}@media(prefers-reduced-motion:reduce){.perfect-party{display:none}}
+
+/* Ver.8.69: larger robot board symbols, sized to each cell */
+.robot-board{max-width:440px;width:100%;grid-auto-rows:auto}.robot-cell{min-width:0;container-type:inline-size;font-size:clamp(32px,8vw,58px);line-height:1;overflow:hidden}.robot-cell .robot-symbol{font-size:82cqi;line-height:1;display:block}@media(orientation:landscape) and (max-height:850px){.robot-board{max-width:310px}.robot-cell{font-size:36px}}
