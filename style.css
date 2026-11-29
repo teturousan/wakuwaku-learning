@@ -82,3 +82,9 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 
 /* Ver.9.47: right-aligned secondary read-aloud control */
 #app .panel .question-read-aloud{display:block;width:max-content;max-width:100%;margin:4px 0 0 auto;font-size:12px;padding:7px 10px;border-radius:9px;text-align:right}
+
+/* Ver.9.49: read-aloud alongside question, not below */
+#app .question-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr) minmax(0,1fr);align-items:end;gap:4px}
+#app .question-row .question{grid-column:2;min-width:0;overflow-wrap:anywhere}
+#app .question-row .question-read-aloud{grid-column:3;justify-self:end;margin:0;font-size:11px;padding:5px 4px;white-space:normal;line-height:1.3}
+@media(max-width:480px){#app .question-row{grid-template-columns: minmax(0,1fr) minmax(0,4fr) minmax(0,1fr)}#app .question-row .question-read-aloud{font-size:10px}}
