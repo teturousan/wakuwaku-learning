@@ -79,3 +79,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 .quiz-mode .feedback:empty{display:none}
 .quiz-mode .choices{margin-bottom:8px}
 .quiz-mode .parent-exclude{font-size:11px;padding:6px 8px;border-radius:8px;margin-left:6px;vertical-align:middle;max-width:100%;white-space:normal}
+
+/* Ver.9.47: right-aligned secondary read-aloud control */
+#app .panel .question-read-aloud{display:block;width:max-content;max-width:100%;margin:4px 0 0 auto;font-size:12px;padding:7px 10px;border-radius:9px;text-align:right}
