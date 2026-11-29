@@ -109,3 +109,7 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 #app .quiz-actions{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:center}
 #app .quiz-actions .parent-exclude{justify-self:center;width:100%;box-sizing:border-box;margin:0}
 #app .quiz-actions .small:first-child,#app .quiz-actions .question-read-aloud{white-space:normal;overflow-wrap:anywhere}
+
+/* Question counter in header */
+header #coins{font-size:clamp(18px,5vw,28px);font-weight:700;text-align:right;white-space:nowrap;margin-left:12px}
+header:has(#coins:not(:empty)){margin-bottom:12px}
