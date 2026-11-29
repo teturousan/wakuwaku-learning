@@ -117,3 +117,7 @@ header:has(#coins:not(:empty)){margin-bottom:12px}
 /* Center question counter independently of back button */
 header{position:relative}
 header #coins:not(:empty){position:absolute;left:50%;transform:translateX(-50%);margin:0;text-align:center;pointer-events:none;font-size:clamp(16px,4.5vw,26px)}
+
+/* Match question counter typography to back button */
+header #coins:not(:empty){font-size:16px;font-weight:bold}
+.quiz-mode header #coins:not(:empty){font-size:15px}
