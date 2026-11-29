@@ -113,3 +113,7 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 /* Question counter in header */
 header #coins{font-size:clamp(18px,5vw,28px);font-weight:700;text-align:right;white-space:nowrap;margin-left:12px}
 header:has(#coins:not(:empty)){margin-bottom:12px}
+
+/* Center question counter independently of back button */
+header{position:relative}
+header #coins:not(:empty){position:absolute;left:50%;transform:translateX(-50%);margin:0;text-align:center;pointer-events:none;font-size:clamp(16px,4.5vw,26px)}
