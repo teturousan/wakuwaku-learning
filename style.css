@@ -126,3 +126,7 @@ body.custom-learning-font button,body.custom-learning-font input,body.custom-lea
 
 /* Home programming label: 2pt smaller */
 .home-mode .tile.programming-tile .subject-text{font-size:calc(clamp(18px,3vw,27px) - 2pt);white-space:nowrap;overflow-wrap:normal}
+
+/* Preserve native browser vertical scrolling and pull-to-refresh */
+html,body{overscroll-behavior-y:auto;touch-action:auto}
+.home-mode .tile,.home-mode .menu{touch-action:auto}
