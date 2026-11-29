@@ -62,3 +62,6 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 
 /* Ver.8.69: larger robot board symbols, sized to each cell */
 .robot-board{max-width:440px;width:100%;grid-auto-rows:auto}.robot-cell{min-width:0;container-type:inline-size;font-size:clamp(32px,8vw,58px);line-height:1;overflow:hidden}.robot-cell .robot-symbol{font-size:82cqi;line-height:1;display:block}@media(orientation:landscape) and (max-height:850px){.robot-board{max-width:310px}.robot-cell{font-size:36px}}
+
+/* Ver.8.70: fill each robot tile with a highly visible icon */
+.robot-board{max-width:340px}.robot-cell{position:relative;container-type:inline-size;overflow:visible}.robot-cell .robot-symbol{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:clamp(26px,110cqi,100px);line-height:1;filter:drop-shadow(0 1px 1px #0003)}@media(orientation:landscape) and (max-height:850px){.robot-board{max-width:230px}}
