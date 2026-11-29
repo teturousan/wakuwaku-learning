@@ -90,3 +90,7 @@ main.home-mode{min-height:100vh;background-color:#fff9eb;background-image:url("d
 @media(max-width:480px){#app .question-row{grid-template-columns: minmax(0,1fr) minmax(0,4fr) minmax(0,1fr)}#app .question-row .question-read-aloud{font-size:10px}}
 
 #app .quiz-next:disabled{background:#d8e0e9;color:#778395;opacity:1;cursor:default;box-shadow:none}
+
+#app .question-row.compact-question{grid-template-columns:minmax(0,1fr) auto;gap:5px;align-items:center}
+#app .question-row.compact-question .question{grid-column:1;white-space:nowrap;overflow-wrap:normal;text-align:center}
+#app .question-row.compact-question .question-read-aloud{grid-column:2;white-space:nowrap;font-size:10px;padding:5px 4px}
