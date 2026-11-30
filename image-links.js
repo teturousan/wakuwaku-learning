@@ -136,5 +136,13 @@
   "かんじの よみ:夕 の 夕 の よみは？": "./images/sky/sunset.jpg",
   "かんじの よみ:玉 の「玉」の よみは？": "./images/derived/ball.jpg",
   "かんじの よみ:子 の「子」の よみは？": "./images/boys/smile.jpg",
-  "りか・てんき・きせつ:あめが ふった あとの じめんは？": "./images/sky/rain.jpg"
+  "りか・てんき・きせつ:あめが ふった あとの じめんは？": "./images/sky/rain.jpg",
+  "かんじの よみ:学年 の「学」の よみは？": "./images/wakuwaku_buildings/building_school.jpg",
+  "かんじの よみ:校庭 の「校」の よみは？": "./images/wakuwaku_buildings/building_school.jpg",
+  "えいご・ばしょ:くうこう は えいごで？": "./images/wakuwaku_buildings/building_airport.jpg",
+  "えいご・ばしょ:airport は どんな いみ？": "./images/wakuwaku_buildings/building_airport.jpg",
+  "えいご・ばしょ:はくぶつかん は えいごで？": "./images/wakuwaku_buildings/building_museum.jpg",
+  "えいご・ばしょ:museum は どんな いみ？": "./images/wakuwaku_buildings/building_museum.jpg",
+  "えいご・ばしょ:レストラン は えいごで？": "./images/wakuwaku_buildings/building_restaurant.jpg",
+  "えいご・ばしょ:restaurant は どんな いみ？": "./images/wakuwaku_buildings/building_restaurant.jpg"
 };for(const questions of Object.values(window.WakuwakuMaterials||{})){if(!Array.isArray(questions))continue;for(const q of questions){if(!q.art&&Object.prototype.hasOwnProperty.call(links,q.id))q.art=links[q.id];}}})();
