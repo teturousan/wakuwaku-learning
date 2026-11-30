@@ -144,5 +144,21 @@
   "えいご・ばしょ:はくぶつかん は えいごで？": "./images/wakuwaku_buildings/building_museum.jpg",
   "えいご・ばしょ:museum は どんな いみ？": "./images/wakuwaku_buildings/building_museum.jpg",
   "えいご・ばしょ:レストラン は えいごで？": "./images/wakuwaku_buildings/building_restaurant.jpg",
-  "えいご・ばしょ:restaurant は どんな いみ？": "./images/wakuwaku_buildings/building_restaurant.jpg"
+  "えいご・ばしょ:restaurant は どんな いみ？": "./images/wakuwaku_buildings/building_restaurant.jpg",
+  "ぶんしょうを よむ:ひる、はなこさんは としょかんで ほんを よみました。\n\nだれが？": "./images/wakuwaku_buildings/building_library.jpg",
+  "ぶんしょうを よむ:きのう、ママは スーパーで りんごを かいました。\n\nだれが？": "./images/wakuwaku_buildings/building_supermarket.jpg",
+  "ぶんしょうを よむ:きょう、ななさんは としょかんで ずかんを かりました。\n\nいつ かりましたか？": "./images/wakuwaku_buildings/building_library.jpg",
+  "ぶんしょうを よむ:きょう、ななさんは としょかんで ずかんを かりました。\n\nだれが かりましたか？": "./images/wakuwaku_buildings/building_library.jpg",
+  "ぶんしょうを よむ:きょう、あおいさんは としょかんで おねえさんと ほんを よみました。\n\nいつ ほんを よみましたか？": "./images/wakuwaku_buildings/building_library.jpg",
+  "ぶんしょうを よむ:きょう、あおいさんは としょかんで おねえさんと ほんを よみました。\n\nだれが ほんを よみましたか？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:きのう、パパは スーパーで パンを かいました。\n\nいつ？": "./images/wakuwaku_buildings/building_supermarket.jpg",
+  "いつ・どこ・だれ:きのう、パパは スーパーで パンを かいました。\n\nだれが？": "./images/wakuwaku_buildings/building_supermarket.jpg",
+  "いつ・どこ・だれ:きょう、はなさんは としょかんで えほんを かりました。\n\nいつ？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:きょう、はなさんは としょかんで えほんを かりました。\n\nだれが？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、みきさんは としょかんで ほんを よみました。\nいつ？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、みきさんは としょかんで ほんを よみました。\nだれが？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、なおさんは としょかんで えほんを かりました。\nいつ？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、なおさんは としょかんで えほんを かりました。\nだれが？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、みさきさんは としょかんで ずかんを かりました。\nそのあと、かばんに いれました。\n\nいつ かりましたか？": "./images/wakuwaku_buildings/building_library.jpg",
+  "いつ・どこ・だれ:ひる、みさきさんは としょかんで ずかんを かりました。\nそのあと、かばんに いれました。\n\nだれが かりましたか？": "./images/wakuwaku_buildings/building_library.jpg"
 };for(const questions of Object.values(window.WakuwakuMaterials||{})){if(!Array.isArray(questions))continue;for(const q of questions){if(!q.art&&Object.prototype.hasOwnProperty.call(links,q.id))q.art=links[q.id];}}})();
