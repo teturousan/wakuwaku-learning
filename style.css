@@ -141,5 +141,7 @@ header #quick-nav button{min-height:44px;padding:6px 7px;font-size:12px;white-sp
 #app .admin-section{margin:8px 0;padding:8px 12px;background:white;border:1px solid #d5e1ec;border-radius:12px}#app .admin-section summary{font-weight:bold;font-size:16px;padding:8px 0;cursor:pointer}#app .admin-section .menu{margin:5px 0;min-height:44px;font-size:15px;padding:9px} 
 
 /* Home mascots: existing repository illustrations; preserve lesson assets. */
-.home-mode .brand-cat{content:url('./images/derived/cat.jpg');aspect-ratio:1/1;object-fit:contain;background:#fff;}
-.home-mode .brand-dog{content:url('./images/forest/shiba.jpg');aspect-ratio:1/1;object-fit:contain;background:#fff;}
+.home-mode .brand-cat{content:url('./images/mascot-cat.png');aspect-ratio:1/1;object-fit:contain;background:transparent;}
+.home-mode .brand-dog{content:url('./images/mascot-dog.png');aspect-ratio:1/1;object-fit:contain;background:transparent;}
+
+.home-mode .brand-dog{order:-1}.home-mode .brand-cat{order:1}.home-mode .brand-words{order:0}
