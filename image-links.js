@@ -263,5 +263,17 @@
   "いつ・どこ・だれ:よる、ゆかさんは いまで てがみを かきました。\nそのあと、ふうとうに いれました。\n\nいつ かきましたか？": "./images/derived/write.jpg",
   "いつ・どこ・だれ:よる、ゆかさんは いまで てがみを かきました。\nそのあと、ふうとうに いれました。\n\nだれが かきましたか？": "./images/derived/write.jpg",
   "いつ・どこ・だれ:きのう、けんとくんは おみせで りんごを かいました。\nそのあと、いえに もちかえりました。\n\nいつ かいましたか？": "./images/derived/apple.jpg",
-  "いつ・どこ・だれ:きのう、けんとくんは おみせで りんごを かいました。\nそのあと、いえに もちかえりました。\n\nだれが かいましたか？": "./images/derived/apple.jpg"
+  "いつ・どこ・だれ:きのう、けんとくんは おみせで りんごを かいました。\nそのあと、いえに もちかえりました。\n\nだれが かいましたか？": "./images/derived/apple.jpg",
+  "えいご・うごき:とぶ は えいごで？": "./images/jump_hurdle.jpg",
+  "えいご・うごき:jump は どんな いみ？": "./images/jump_hurdle.jpg",
+  "りか・てんき・きせつ:あめの ひに つかうのは？": "./images/sky/rain.jpg",
+  "りか・てんき・きせつ:あつい ひに ひざしを さえぎるのは？": "./images/sky/sun.jpg",
+  "りか・てんき・きせつ:つよい かぜの ときは どうする？": "./images/wind_pinwheel.jpg",
+  "りか・てんき・きせつ:せんたくものが かわきやすいのは？": "./images/hang_laundry.jpg",
+  "りか・てんき・きせつ:あめの ひに そとで ぬれないために つかうのは？": "./images/sky/rain.jpg",
+  "りか・からだの しくみ:ものを みる ものは め です。あっている？": "./images/derived/eye.jpg",
+  "りか・ものの しくみ:てつ は なにを する・どんな もの？": "./images/magnet_paperclips.jpg",
+  "りか・ものの しくみ:はかり は なにを する・どんな もの？": "./images/compare_weight.jpg",
+  "りか・うちゅう・ちきゅう:ボール は なにを する・どんな もの？": "./images/derived/ball.jpg",
+  "りか・うちゅう・ちきゅう:たいようは ほしの なかま？": "./images/sky/sun.jpg"
 };for(const questions of Object.values(window.WakuwakuMaterials||{})){if(!Array.isArray(questions))continue;for(const q of questions){if(!q.art&&Object.prototype.hasOwnProperty.call(links,q.id))q.art=links[q.id];}}})();
