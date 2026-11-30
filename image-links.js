@@ -130,5 +130,11 @@
   "りか・からだの しくみ:ての ゆびは ふつう かたてに なんぼん？": "./images/derived/hand.jpg",
   "りか・ものの しくみ:はさみ は なにを する・どんな もの？": "./images/derived/scissors.jpg",
   "りか・ものの しくみ:ボール は なにを する・どんな もの？": "./images/derived/ball.jpg",
-  "りか・ものの しくみ:じしゃくに つきやすいのは？": "./images/magnet_paperclips.jpg"
+  "りか・ものの しくみ:じしゃくに つきやすいのは？": "./images/magnet_paperclips.jpg",
+  "かんじの よみ:木 の 木 の よみは？": "./images/forest/stump.jpg",
+  "かんじの よみ:林 の 林 の よみは？": "./images/forest/forest.jpg",
+  "かんじの よみ:夕 の 夕 の よみは？": "./images/sky/sunset.jpg",
+  "かんじの よみ:玉 の「玉」の よみは？": "./images/derived/ball.jpg",
+  "かんじの よみ:子 の「子」の よみは？": "./images/boys/smile.jpg",
+  "りか・てんき・きせつ:あめが ふった あとの じめんは？": "./images/sky/rain.jpg"
 };for(const questions of Object.values(window.WakuwakuMaterials||{})){if(!Array.isArray(questions))continue;for(const q of questions){if(!q.art&&Object.prototype.hasOwnProperty.call(links,q.id))q.art=links[q.id];}}})();
