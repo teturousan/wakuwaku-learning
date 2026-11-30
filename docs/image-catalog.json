@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "imageCount": 683,
+  "imageCount": 685,
   "additionalMappings": 276,
   "folders": {
     "archive/images/monster": {
@@ -11,6 +11,30 @@
       "count": 5,
       "bytes": 10195159
     },
+    "archive/images/source_sheets/animals": {
+      "count": 3,
+      "bytes": 5436085
+    },
+    "archive/images/source_sheets/daily_items": {
+      "count": 1,
+      "bytes": 2040791
+    },
+    "archive/images/source_sheets/fairy_tale": {
+      "count": 4,
+      "bytes": 9420413
+    },
+    "archive/images/source_sheets/food": {
+      "count": 3,
+      "bytes": 5802075
+    },
+    "archive/images/source_sheets/people": {
+      "count": 2,
+      "bytes": 4287145
+    },
+    "archive/images/source_sheets/vehicles": {
+      "count": 1,
+      "bytes": 1852515
+    },
     "archive/images/webp": {
       "count": 5,
       "bytes": 1387760
@@ -20,8 +44,8 @@
       "bytes": 2459
     },
     "images": {
-      "count": 231,
-      "bytes": 33271461
+      "count": 219,
+      "bytes": 4909312
     },
     "images/boys": {
       "count": 20,
@@ -123,6 +147,90 @@
       "path": "archive/images/originals/05_a_clean_colorful_kawaii_cartoon_illustration_in_a.png",
       "bytes": 2050051,
       "sha": "c9b2828f97f529e492a0b73d4febead3323e7500",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/animals/かわいい森の動物ステッカーシート.png",
+      "bytes": 1842632,
+      "sha": "3ee77fa9a96ed291b38e7f909caeb467507edb18",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/animals/かわいい海の生き物ステッカー図鑑.png",
+      "bytes": 1800032,
+      "sha": "65bdabaa7c58846796aa83ace1018212bcf3f3d8",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/animals/かわいい空の仲間たち図鑑.png",
+      "bytes": 1793421,
+      "sha": "94ee45b838a9b7bc4835a0750594a11d98a1d287",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/daily_items/かわいい日用品と文房具のアイコンシート.png",
+      "bytes": 2040791,
+      "sha": "9fa8a0d98602dc7d38961a6e1d131233fc317a39",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/fairy_tale/かわいいプリンセスのポーズ集.png",
+      "bytes": 2197256,
+      "sha": "13ad35d9d3112b65237f8e975419357cb97ebda6",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/fairy_tale/かわいい童話ロイヤルキャラクター大集合.png",
+      "bytes": 2456484,
+      "sha": "6cb02cac3bc53f7647491b9e90193c5fd01e607d",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/fairy_tale/カラフルな童話プリンセス30人のキュートなイラストシート.png",
+      "bytes": 2597301,
+      "sha": "43036de69306643a199bad1f56362311c5e5c590",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/fairy_tale/王子さまの楽しいポーズ集.png",
+      "bytes": 2169372,
+      "sha": "3f49c0373a3b44d27a8f7a9cdd161a82aea8ade3",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/food/かわいい食べものアイコン大集合-1.png",
+      "bytes": 1756769,
+      "sha": "d5a63c9ffb76a5223fde36d3e64c253bacb7b411",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/food/かわいい食べ物アイコンのステッカーシート-3.png",
+      "bytes": 2028769,
+      "sha": "51110f0bed42f0ab304c3216ebbbfaed931f9f4c",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/food/カラフルな食べ物アイコンのシールシート-2.png",
+      "bytes": 2016537,
+      "sha": "f71e8b6c291125e2215b5748547b61ca61c036c9",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/people/かわいい子どもたちの毎日ステッカー集.png",
+      "bytes": 2170574,
+      "sha": "c46875475aaa0db541bbe5a597cabc4346d319b2",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/people/男の子と女の子の表情セット.png",
+      "bytes": 2116571,
+      "sha": "afc18532f93048b2e84f751dcdb05f514df12393",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/source_sheets/vehicles/カラフルな乗り物図鑑シート.png",
+      "bytes": 1852515,
+      "sha": "95f3c3092e01a77218b5dfa5c5f10ab8a3b3c426",
       "additionalMapping": false
     },
     {
@@ -2472,6 +2580,18 @@
       "additionalMapping": false
     },
     {
+      "path": "images/mascot-cat.png",
+      "bytes": 239201,
+      "sha": "f8cb0be00d923c15841557425bc5482fa3a97ec8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/mascot-dog.png",
+      "bytes": 237674,
+      "sha": "73f828bbdd3dfa06b91f4476d48fd72529f8de50",
+      "additionalMapping": false
+    },
+    {
       "path": "images/math/apple_count.jpg",
       "bytes": 81508,
       "sha": "b2bb28d8edf5827f7127285cf5d323b019d49b54",
@@ -4090,90 +4210,6 @@
       "bytes": 17860,
       "sha": "22baa026e475ade3e517f82f9dda38952e723b53",
       "additionalMapping": true
-    },
-    {
-      "path": "images/かわいいプリンセスのポーズ集.png",
-      "bytes": 2197256,
-      "sha": "13ad35d9d3112b65237f8e975419357cb97ebda6",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい子どもたちの毎日ステッカー集.png",
-      "bytes": 2170574,
-      "sha": "c46875475aaa0db541bbe5a597cabc4346d319b2",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい日用品と文房具のアイコンシート.png",
-      "bytes": 2040791,
-      "sha": "9fa8a0d98602dc7d38961a6e1d131233fc317a39",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい森の動物ステッカーシート.png",
-      "bytes": 1842632,
-      "sha": "3ee77fa9a96ed291b38e7f909caeb467507edb18",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい海の生き物ステッカー図鑑.png",
-      "bytes": 1800032,
-      "sha": "65bdabaa7c58846796aa83ace1018212bcf3f3d8",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい空の仲間たち図鑑.png",
-      "bytes": 1793421,
-      "sha": "94ee45b838a9b7bc4835a0750594a11d98a1d287",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい童話ロイヤルキャラクター大集合.png",
-      "bytes": 2456484,
-      "sha": "6cb02cac3bc53f7647491b9e90193c5fd01e607d",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい食べものアイコン大集合-1.png",
-      "bytes": 1756769,
-      "sha": "d5a63c9ffb76a5223fde36d3e64c253bacb7b411",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/かわいい食べ物アイコンのステッカーシート-3.png",
-      "bytes": 2028769,
-      "sha": "51110f0bed42f0ab304c3216ebbbfaed931f9f4c",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/カラフルな乗り物図鑑シート.png",
-      "bytes": 1852515,
-      "sha": "95f3c3092e01a77218b5dfa5c5f10ab8a3b3c426",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/カラフルな童話プリンセス30人のキュートなイラストシート.png",
-      "bytes": 2597301,
-      "sha": "43036de69306643a199bad1f56362311c5e5c590",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/カラフルな食べ物アイコンのシールシート-2.png",
-      "bytes": 2016537,
-      "sha": "f71e8b6c291125e2215b5748547b61ca61c036c9",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/王子さまの楽しいポーズ集.png",
-      "bytes": 2169372,
-      "sha": "3f49c0373a3b44d27a8f7a9cdd161a82aea8ade3",
-      "additionalMapping": false
-    },
-    {
-      "path": "images/男の子と女の子の表情セット.png",
-      "bytes": 2116571,
-      "sha": "afc18532f93048b2e84f751dcdb05f514df12393",
-      "additionalMapping": false
     }
   ]
 }
