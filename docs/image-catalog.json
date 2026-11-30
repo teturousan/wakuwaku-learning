@@ -1,0 +1,4179 @@
+{
+  "date": "2026-11-30",
+  "imageCount": 683,
+  "additionalMappings": 276,
+  "folders": {
+    "archive/images/monster": {
+      "count": 3,
+      "bytes": 298977
+    },
+    "archive/images/originals": {
+      "count": 5,
+      "bytes": 10195159
+    },
+    "archive/images/webp": {
+      "count": 5,
+      "bytes": 1387760
+    },
+    "(root)": {
+      "count": 1,
+      "bytes": 2459
+    },
+    "images": {
+      "count": 231,
+      "bytes": 33271461
+    },
+    "images/boys": {
+      "count": 20,
+      "bytes": 157626
+    },
+    "images/derived": {
+      "count": 31,
+      "bytes": 267686
+    },
+    "images/english": {
+      "count": 19,
+      "bytes": 1114265
+    },
+    "images/forest": {
+      "count": 82,
+      "bytes": 298543
+    },
+    "images/girls": {
+      "count": 20,
+      "bytes": 157156
+    },
+    "images/japanese": {
+      "count": 10,
+      "bytes": 921953
+    },
+    "images/math": {
+      "count": 15,
+      "bytes": 1202300
+    },
+    "images/programming": {
+      "count": 4,
+      "bytes": 301884
+    },
+    "images/science": {
+      "count": 10,
+      "bytes": 1020202
+    },
+    "images/sea": {
+      "count": 78,
+      "bytes": 304361
+    },
+    "images/sky": {
+      "count": 61,
+      "bytes": 278912
+    },
+    "images/wakuwaku_buildings": {
+      "count": 48,
+      "bytes": 537829
+    },
+    "images/wakuwaku_ghosts": {
+      "count": 40,
+      "bytes": 557361
+    }
+  },
+  "images": [
+    {
+      "path": "archive/images/monster/menu_01.jpg",
+      "bytes": 100401,
+      "sha": "dbeb1397d651b56c87dd8787c011edb14b8ccb14",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/monster/menu_02.jpg",
+      "bytes": 97626,
+      "sha": "40c5638584b49a53afc1ed9fd32caae3d10d0c3e",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/monster/menu_03.jpg",
+      "bytes": 100950,
+      "sha": "b61cb0c521269c8e169dd23cb429aa70529f3cb4",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/originals/01_a_bright_cute_chibi_cartoon_illustration_collage.png",
+      "bytes": 1908095,
+      "sha": "be9f9de73ffe134a1c6634b6e7d06c5c17a3ec4c",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/originals/02_a_bright_cute_colorful_educational_illustration.png",
+      "bytes": 2144680,
+      "sha": "cb29cb74bca6f0a0f99510936cc43b3bf1f4d424",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/originals/03_a_clean_colorful_kawaii_cartoon_illustration_with.png",
+      "bytes": 2104819,
+      "sha": "406a6254f639b5dd1db3e6d2124998f6eb748500",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/originals/04_a_clean_cute_cartoon_illustration_in_a_4_3_layout.png",
+      "bytes": 1987514,
+      "sha": "a4c940c49d971debbda5abd1a3184dc8a552b170",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/originals/05_a_clean_colorful_kawaii_cartoon_illustration_in_a.png",
+      "bytes": 2050051,
+      "sha": "c9b2828f97f529e492a0b73d4febead3323e7500",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/webp/01.webp",
+      "bytes": 225110,
+      "sha": "d9b007c348926e4daa89f9e07d9613dfb85bd501",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/webp/02.webp",
+      "bytes": 295724,
+      "sha": "6883e9f032ddc5d728e4fbfafe4f51c583ded938",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/webp/03.webp",
+      "bytes": 316268,
+      "sha": "b7509c5a9442d1641886833387839a4bd7e61c19",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/webp/04.webp",
+      "bytes": 246752,
+      "sha": "645101f0a1cc82dafa678043f4850e9f846d37e0",
+      "additionalMapping": false
+    },
+    {
+      "path": "archive/images/webp/05.webp",
+      "bytes": 303906,
+      "sha": "2fad69d6961150e35e515f36f35bc513ff0186cd",
+      "additionalMapping": false
+    },
+    {
+      "path": "icon.png",
+      "bytes": 2459,
+      "sha": "2480953e89240e3675b38321ad6da50d3e1041d6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/01167596bf0b13b6c25e.jpg",
+      "bytes": 16632,
+      "sha": "6a5bdd8e5b990f9a3d82a90f95f1f6651a2a3ad6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/04902ba736f963e147ef.jpg",
+      "bytes": 17147,
+      "sha": "03f2731178cbf9978c897f777b1c69e26a97ce6a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/06ea74d37cce7463af2e.jpg",
+      "bytes": 36485,
+      "sha": "4c0e0a148e83e27130bcd02ac5e680c9d62a4118",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/08c2faa5b1541750d985.jpg",
+      "bytes": 24925,
+      "sha": "c2071e9655e423def574befef382fce164711be5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/0b37ae29101b4c890949.jpg",
+      "bytes": 28371,
+      "sha": "096d4478d5505809f8c75a46cc1efb4ed1d8c0a2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/0b6f40547fa499c168c2.jpg",
+      "bytes": 32415,
+      "sha": "8fb0207ff8b5d2470f177dcba1de56d1af555a86",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/0bef66cbb2740d287c21.jpg",
+      "bytes": 26369,
+      "sha": "ef5987bc73792402e9868cac7713a8b6d97a0f56",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/1078235c657ccd1230e8.jpg",
+      "bytes": 23456,
+      "sha": "1ab0de7a890245a98e0b4bc90419dc3a94b380ef",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/12bd65483eaa9e426617.jpg",
+      "bytes": 13400,
+      "sha": "42e54a88ca0195becd352cdded318fba41bf5803",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/130448d38eea7ec967f4.jpg",
+      "bytes": 26499,
+      "sha": "0f107a604e4b5129b1bda0a083941373a63fa014",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/130dd584aabac4705b3b.jpg",
+      "bytes": 19008,
+      "sha": "6db69147d4b12331091a099d359ae750c6f74227",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/14bb00aea720b8c615db.jpg",
+      "bytes": 41220,
+      "sha": "c5a580dba60725a4200359cf215dd870afe7fc0d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/176bc9a60f01cca1a026.jpg",
+      "bytes": 14274,
+      "sha": "bda46589f69a89ebb324995421842758cfdff4ff",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/187e0f3a34fa2a763414.jpg",
+      "bytes": 15094,
+      "sha": "a6ac8827dc8667af62c282b3edde188f0137fae3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/1a504cfb4539ca02686c.jpg",
+      "bytes": 14164,
+      "sha": "946653b9bdcfd20ad1a73f6b2607d67308116a0e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/1ced077c10025e626d48.jpg",
+      "bytes": 14686,
+      "sha": "96a3818ca0d49619672ca736cda21c0fdd750c94",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/1f7bcd4c9447080cc01e.jpg",
+      "bytes": 9674,
+      "sha": "74170b4c21459c8c2eed0181a8d3124ec8e3b29b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/20a9bd2d85e18c96f144.jpg",
+      "bytes": 19071,
+      "sha": "312bcd0c74b7508527322cc1b029f3a44b0ff42d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/20ca3de38b54ae587059.jpg",
+      "bytes": 12124,
+      "sha": "2a74e206d85be34b3b23e19c638a7db9884e1bca",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/21f34b9ce0410f44dad3.jpg",
+      "bytes": 15723,
+      "sha": "2eb13a20513a28e833a76de21bd7c18827adc87e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/220342d3f0c7323f974f.jpg",
+      "bytes": 26529,
+      "sha": "24ab07aff429b620ea79702f983f06eb109737e6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/23628e6eae3555e755f7.jpg",
+      "bytes": 33674,
+      "sha": "97583ebdaa4cc5cbae2f25f2b9d5926b5d676d8b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/251f7fef92e46e400a45.jpg",
+      "bytes": 18287,
+      "sha": "4ce0f0e7727165ae0868453df8b9c63f91bc756a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2741f60c2ff48d723777.jpg",
+      "bytes": 15641,
+      "sha": "7dee3b2fc37b77c8738b4eceb71d644ac2a7c8e7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/277157ff54da8c90eab4.jpg",
+      "bytes": 22715,
+      "sha": "f08712dc5281b808d7f7a9f8149372abbd6e13fe",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2b24190116d9353a1679.jpg",
+      "bytes": 17380,
+      "sha": "aa73effd3113a90cc54438230f07c06a2b864491",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2b3e7a328eb7d8dafcd9.jpg",
+      "bytes": 18120,
+      "sha": "8bc667ee7eb10739098fcd788ebfe486636b349b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2c2dae0dd0415b9eea4a.jpg",
+      "bytes": 19450,
+      "sha": "d306d6a2fbec90c60070aa4ab1e0d15ffa06a350",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2c7ab5d388f08dbd8de6.jpg",
+      "bytes": 13149,
+      "sha": "2d6baee80a0d73fe96341af63add194a28dcba46",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2c7e616810d3a2ff1368.jpg",
+      "bytes": 21068,
+      "sha": "f074a6ed282355c32eaeb5c6bc17fcb509f5683e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2e15dccdc0f61a72d3da.jpg",
+      "bytes": 17546,
+      "sha": "e026da1889d70d0b1b5dd515ad52f2c691c63783",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/2f2ee6b4b6ded083ec4c.jpg",
+      "bytes": 11086,
+      "sha": "6c98032a3e54ef2ef9d9bf777f4e8d32c64f8ab1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/32e1dc55222f80289f12.jpg",
+      "bytes": 16559,
+      "sha": "6b3fa4084ed4f82fc10013f412b59381ecdda668",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/33484549f97f766032be.jpg",
+      "bytes": 15428,
+      "sha": "ded1e3a8d04dd66d5c0b59dff8efe33141178bf0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/356215582c413c9f387a.jpg",
+      "bytes": 39165,
+      "sha": "4ee5f0ce08150571f51772360e7fd772fec7f2ef",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/37143c0c30455a7ee670.jpg",
+      "bytes": 22040,
+      "sha": "dec93b1861080b25a46fec756f15956208166eaa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/391d863715b4a6b6426d.jpg",
+      "bytes": 25451,
+      "sha": "b65919b512aefa718ab3c955e3389f7e4b299671",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/3999fd5b5e41cb44355e.jpg",
+      "bytes": 17889,
+      "sha": "68e3d76e52d13438da1e71008d4c50504c79b3ea",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/3b2883756f7afc5eb5b5.jpg",
+      "bytes": 33718,
+      "sha": "e7ec5f3e886fa1b33f6b61d782c242bd429edf65",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/3cd5b635987fd9566e58.jpg",
+      "bytes": 27505,
+      "sha": "70e52a5799b059a43f465f7cd28b3ed01517a9d9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/3f0bd2399066867d6e0f.jpg",
+      "bytes": 19306,
+      "sha": "06f4be03f88e1a53ac8b7a2a964dbd7c4f649146",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4064bfc9b9eb15eb712c.jpg",
+      "bytes": 22253,
+      "sha": "6ab871bb23f5507ca5cc1d86efc8f6064b7612cc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/408ef1dcb5d08b737b38.jpg",
+      "bytes": 18921,
+      "sha": "3d334d3c7ffc10f444ca85d47bb0640cd6a9673e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/41897437255cdbdd23d9.jpg",
+      "bytes": 13955,
+      "sha": "49026ecdfde4c4a0a801ca556466b18fb7800ae5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4635ba81eeed98512f3d.jpg",
+      "bytes": 25511,
+      "sha": "afe627d2d166785bdd7af7ba741e9f42c3656aa9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/46a2ca46841dfc4d04eb.jpg",
+      "bytes": 17053,
+      "sha": "f3119215ca5e0423fdab4ef2b94ff5d9acb42879",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4a42d9fe429caf5b94ac.jpg",
+      "bytes": 16576,
+      "sha": "51747871bd456b9d9568bb723f879a87ac57afb4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4b1fb6bb3fbdba4c6905.jpg",
+      "bytes": 38407,
+      "sha": "037d19c14ee29eb7a8247106756febe4b101783a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4cf3c6fff538e5f38ea2.jpg",
+      "bytes": 18558,
+      "sha": "e11eca1ea6eca18574b53a6fd29dea62615be2bd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/4f00d25d6f3ad23e4d12.jpg",
+      "bytes": 16114,
+      "sha": "2f9c6a93052cbb6f252aef278440331e6d1f0e5a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/51638bd2a2fa8fcfbf43.jpg",
+      "bytes": 12573,
+      "sha": "14ba65bf8e45182fa5d85842f10f838730c8ea99",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/517b7b7ecadf7b1894a4.jpg",
+      "bytes": 11264,
+      "sha": "0f94763ea579932b9779d7b986d31a6d7be5421b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/523b585147240e624050.jpg",
+      "bytes": 16176,
+      "sha": "ac14d6dc15e66a47230353368b2044f1e015973b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/53adeceb063554f29f08.jpg",
+      "bytes": 23662,
+      "sha": "846ec0acee9ff295d89367ca30e381be20d552fa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/53c092e0c271ad1307f5.jpg",
+      "bytes": 16120,
+      "sha": "88e78092d17ba56bbba4668351207b5c2fa2ef3a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/546d2b42d10bf603e243.jpg",
+      "bytes": 28732,
+      "sha": "81012b19601ded9e5fd57aafca7795fa2195224d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/55344953c10e303c1456.jpg",
+      "bytes": 18576,
+      "sha": "998680a3bad77e3b30823a983002f0de51f546d6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/56bfacd9cc5d430f90cb.jpg",
+      "bytes": 20972,
+      "sha": "1abf389eaac4f162612f80e1daf547a2d9056476",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/57336075655f66b6d55d.jpg",
+      "bytes": 16535,
+      "sha": "983f3ffa22ac0ad54276f93d19ed3198c415af0d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/576ae793652b0ad5b8ab.jpg",
+      "bytes": 19299,
+      "sha": "18ece14a00358465a6816eb27191b25784b252e5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/596c1a1d7cbd69733e67.jpg",
+      "bytes": 18262,
+      "sha": "d7e1f30058f23c75e7c61e29a032b3e59a7892ec",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/59e88f801472d23b0ca5.jpg",
+      "bytes": 21121,
+      "sha": "eabcdb7e6b8bb45ae3b094a319bff4d9360e71e2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5c19d854dddd44c8e190.jpg",
+      "bytes": 16358,
+      "sha": "0b3601ffe2c64550f5eac1374e7dba62ed836f62",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5cfe11864b582ae1cfa9.jpg",
+      "bytes": 18337,
+      "sha": "1964f4090a72d5c2c5d6476781ac6aa9805932ec",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5d1a3af5183f22d89a01.jpg",
+      "bytes": 26635,
+      "sha": "c8cceb8685e06c6212a0f68b4c6ee160d6971691",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5d8ec9f52feaed8b3a09.jpg",
+      "bytes": 23822,
+      "sha": "912e658a9b0fcf36cfce1f5e27d9068cd91a6caf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5e3ae89d1568824312ad.jpg",
+      "bytes": 29293,
+      "sha": "87acba277fe9ac3cdaab2ffbc439595b0f9add96",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/5ebd980f0ebc57377f12.jpg",
+      "bytes": 21621,
+      "sha": "d64732791b0718d10b1ad9c55d395c1e9d137389",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/634715648536ec18b958.jpg",
+      "bytes": 17372,
+      "sha": "27df6d44279fbdc8f3bbe70f47a0de29e6c77847",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/653d6946105560924f8c.jpg",
+      "bytes": 27347,
+      "sha": "72f33258fa15ec45c71c5745c21fb6abc8d1f587",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/65a0041f817574501b20.jpg",
+      "bytes": 21257,
+      "sha": "99b4a8f4e1d87629de014889004e2829085f1dd3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/6672dce6f9c5ff800af2.jpg",
+      "bytes": 25628,
+      "sha": "86e7e406abe5c386d559286b1fa9ce97e8555736",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/68fae32d8ca90bc46b13.jpg",
+      "bytes": 30062,
+      "sha": "797fba74dc2843cf980dc587f466f19b10fc7fe2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/690e8cbcb5bf0fd3c544.jpg",
+      "bytes": 15675,
+      "sha": "0e2e9bd5965f5c9de2ebaed5fce3c8566277dc81",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/69a6e25a4e57eb83590a.jpg",
+      "bytes": 21700,
+      "sha": "83a56a498b38bc084f3648934d73f2e1619ddf9d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/6b54d0c18ca4cb15f31a.jpg",
+      "bytes": 23603,
+      "sha": "182e29cf6df98ce86f1bcc2274dee0f22e13127a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/6f0a4f5f9c1a91190ef6.jpg",
+      "bytes": 23672,
+      "sha": "c732eaa9a01e32e80f38aa819172d7e8f977905e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7034726a7003125a6fe9.jpg",
+      "bytes": 19018,
+      "sha": "9c68d527ae2dce56ac8a0a2d68fc9e46d641e1ae",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/73e9fc59f79ee3ef5a1c.jpg",
+      "bytes": 18349,
+      "sha": "9c8d7fc4517a7ec4704a01dd51dc7cf72b1543b3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/74b3d411f1795000b8d6.jpg",
+      "bytes": 13689,
+      "sha": "bc9b682f4f63866be95f921d9fd5bc17e1e59f5a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/75fb44bf8b267fc6ed73.jpg",
+      "bytes": 19979,
+      "sha": "3f55c45cd7bcc49ddcc2f3ba83229d1456de1120",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7da720c73b267efa4fe1.jpg",
+      "bytes": 22348,
+      "sha": "0f7fa895a99e433dee3d7c2687c6ee24d7da6ac9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7dd81ab9589cffc3b50b.jpg",
+      "bytes": 14938,
+      "sha": "6287a25834831e33800b75d4eb749d2a4175c087",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7e0795025e0b0d36dc65.jpg",
+      "bytes": 20778,
+      "sha": "c1538c5d9c0b60fec40cc24c2d2c42875748aecd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7eb7283d7ad63c86a679.jpg",
+      "bytes": 19077,
+      "sha": "4b7a8ff81f0388efa12d1dc83a2c3830f78971c5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/7ed66986101ee88479f2.jpg",
+      "bytes": 17548,
+      "sha": "f30328ddc16806d8b78e8b4ed454be3db817e802",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8177356509e6f43af6c2.jpg",
+      "bytes": 26585,
+      "sha": "ef94ff66fff55f06192fe436fbb394899e4286a5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/81d2645672e5a9e312c7.jpg",
+      "bytes": 16933,
+      "sha": "2eb6c80b14d287021b88a1f1fd3854cafab7984d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/870789be88ac2fb13e9a.jpg",
+      "bytes": 22365,
+      "sha": "e630d56d8ee618941f4e726fabad9ec6e2b74236",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/87cb8a0affc90de35d68.jpg",
+      "bytes": 17831,
+      "sha": "120699c54dbafacbf3b0625a8f176e1e1a936ea9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8861671aaa8dd63562ab.jpg",
+      "bytes": 25513,
+      "sha": "d9e685ec44ff17e64b983e6df2182a57820ae856",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8aa6f1414bd91e3cca72.jpg",
+      "bytes": 25833,
+      "sha": "24fdb8a8617a0218aec82e0b035624af3473a7eb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8b507a4b9d68e3514c63.jpg",
+      "bytes": 19557,
+      "sha": "89b4900dcf958877c1bc8cba3cf6a78ffa5721a0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8b5191ec8be9703b4de0.jpg",
+      "bytes": 17838,
+      "sha": "7a3944c9ace0fc08f72e1b38ceaa28bd6c4c8253",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8d0ef09da9bdd9114e33.jpg",
+      "bytes": 23601,
+      "sha": "fcbad74837a5b2fc025958606e8f004e8babfb0d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8ea09c74c80ec2fcf790.jpg",
+      "bytes": 26954,
+      "sha": "c1cf0a69ec789e2338930ee2e09ab20c5f192f87",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8f38772fbb7d40086a39.jpg",
+      "bytes": 22324,
+      "sha": "257f3ed8342b25e8c49aac48d33feddf24feb7e0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/8f4760c4a3035ecb3516.jpg",
+      "bytes": 16143,
+      "sha": "5e32ef3e4a272111903a93df9ea0c1b22c81adf1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/90b3ed78fb54b3996fa6.jpg",
+      "bytes": 25491,
+      "sha": "c550bfd167397aa756475b4a31e41ab959f2b8fd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/91898d234c7ecc23e676.jpg",
+      "bytes": 18645,
+      "sha": "a982742ede597ebfa2ddf4ebdf1be15b8df99880",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/920d2de5204e3f782ef9.jpg",
+      "bytes": 23489,
+      "sha": "3469c36315849f398f0ef8b30f1d9904fa593693",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/92e91d6e6c36d4dc53b7.jpg",
+      "bytes": 14895,
+      "sha": "6d85300e4c635adb389b28dcf83059f3c908330f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/940772e11fefcf978f63.jpg",
+      "bytes": 16511,
+      "sha": "f0bf3dbc7975fb3bd23fb32c2cbea4af475fcd2f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/975ab92fb334e2f8c2f5.jpg",
+      "bytes": 19018,
+      "sha": "08155c2ddf90cb692769b50a160e57d11efcbaa6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/99237e0137eb295f63fd.jpg",
+      "bytes": 23623,
+      "sha": "2aed1b71036507e158e3b30e11f56f3c6216356b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/99853165bea00f1c0b5d.jpg",
+      "bytes": 19615,
+      "sha": "1e8d0609b676c6449bf293db4b73ea099743e737",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/9cc85272a50bcb695ebc.jpg",
+      "bytes": 12013,
+      "sha": "04e39c9bc810dedf2e38367001fa46db3ff971f4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/9e4b0697f58effb50937.jpg",
+      "bytes": 26141,
+      "sha": "21f1797ac3d5d4dbf889be01485b01597e0881c7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/9f2fb1c073d084d09398.jpg",
+      "bytes": 23380,
+      "sha": "6bbf77debb40128c2d406dfe66c9e80b9f032c3e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/9fe29542d99d71c86d2f.jpg",
+      "bytes": 23195,
+      "sha": "c1961d61131ed95c0f9be0c9c4c4354445a62595",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a2c053a697376771b319.jpg",
+      "bytes": 20032,
+      "sha": "710c8dac5688a0c67c457508d9782e2c4402709b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a3cf1eb77d32780f35e6.jpg",
+      "bytes": 10858,
+      "sha": "5042f937f2cf6d95acc4e0220c81605f22c719d3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a6d1ddd861bb87a8a6cb.jpg",
+      "bytes": 19273,
+      "sha": "1b4b4b17bfa513b094aa402bf163a66c9070a0f5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a81c83791162ba6d6ed8.jpg",
+      "bytes": 13953,
+      "sha": "681c54510f4851902cc65d5489003ac4deb0e9b0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a83a70d480805f594d86.jpg",
+      "bytes": 24416,
+      "sha": "c245855144e470ae5450e54e60e7c5614de4fbb4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/a88c9e0451e931152c88.jpg",
+      "bytes": 21023,
+      "sha": "eeb84b2e2b25b0646c0ea4de349bb645ffdbcd6c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/abaffc15e9e313636e93.jpg",
+      "bytes": 11663,
+      "sha": "87459a5a8613dca6f1eb8589930c0dbb81faced8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ac9e3c36ca5ce1c5c296.jpg",
+      "bytes": 15182,
+      "sha": "dfdafc298be888cdaf96f90bb1c127e781c2d845",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/add_two_cars.jpg",
+      "bytes": 18024,
+      "sha": "e64cf4aeba655b83d915a6d673d0150e60fa9643",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b0e996704379b8b5984f.jpg",
+      "bytes": 16135,
+      "sha": "8a0e95a8a01b72fa5519083826ae9e5ff6dff429",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b16cbabd57270b6a4b7e.jpg",
+      "bytes": 16756,
+      "sha": "107550744b824d11a2f66636020f44673cbbd0dc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b41b9c65a8d9bf877c82.jpg",
+      "bytes": 16632,
+      "sha": "c12c914d8d171fc491c628c5b1dd3a28ee226a8d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b4445bf44abdf8a0f690.jpg",
+      "bytes": 17007,
+      "sha": "289ddbd059227b506197b0b762dbc33722e644e2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b4b9cb60a27564f73502.jpg",
+      "bytes": 36027,
+      "sha": "addaaee3730636cd204f0998f60bdaf73f866f89",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b5862d0ab0fd02a8e75f.jpg",
+      "bytes": 15997,
+      "sha": "62cf71ab3bc6fc4c807e611501ebd1b3bc42d728",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b64f450a398a9e0e38ec.jpg",
+      "bytes": 15361,
+      "sha": "c23e523dec98b2323d74553af19e72c394710e04",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/b8a74a0e5f28039b647c.jpg",
+      "bytes": 18234,
+      "sha": "9ba7aefb28a359c0c629200b0d5f881a2dec8030",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ball_in_box.jpg",
+      "bytes": 11621,
+      "sha": "42c24f2314e2beee7d2419e9d76906ca90efb893",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ball_on_box.jpg",
+      "bytes": 8406,
+      "sha": "312def394765d418f3e9e373a6694d91a0d125f6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ball_under_chair.jpg",
+      "bytes": 61704,
+      "sha": "f4102a8df26fdedff709cd3b32002e5a8098404e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/banana.jpg",
+      "bytes": 10602,
+      "sha": "b3062e288ed19aa5f68424e56735299942f4830b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/bcbbf6fdc4275bab74e5.jpg",
+      "bytes": 26554,
+      "sha": "9de40194c1b3c057014dbef0973e7fbb7c2699c6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/be88eeb5078f61d8ac53.jpg",
+      "bytes": 20652,
+      "sha": "216131a747ce596c9066495d3b2dbdc7bec38565",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/bf7c4fb35b6562a40534.jpg",
+      "bytes": 11370,
+      "sha": "0b5e3a765e451b771a21835e5e0733d7241f0142",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/blow_bubbles.jpg",
+      "bytes": 16436,
+      "sha": "a4a852586785c86fde2bfe7818875848e4543f81",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/boys/angry.jpg",
+      "bytes": 8807,
+      "sha": "24aa2a950af4263195733b3e4e6bb7d72446dd7b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/cheer.jpg",
+      "bytes": 8035,
+      "sha": "a5e42cf7b726a030ae07e186daa42b2f0679b283",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/confident.jpg",
+      "bytes": 7468,
+      "sha": "49309a888545122cb1f64b544850f3270a550a91",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/crying.jpg",
+      "bytes": 9448,
+      "sha": "357659c03ee8eb2618e33e7dae2f754f71fa8941",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/boys/delighted.jpg",
+      "bytes": 8683,
+      "sha": "1450bf98c461c5153786bc1a5523d6f448238d45",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/gentle.jpg",
+      "bytes": 6491,
+      "sha": "9c0119ebd59c7572a160cecc00e0e3b9658f49bb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/idea.jpg",
+      "bytes": 7457,
+      "sha": "9c6019d2df30ab93b705c08f6f1d392e2c43f890",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/laugh.jpg",
+      "bytes": 7529,
+      "sha": "8b2f9b7e9240638b6e30bdcf5f61e532103e88ac",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/boys/love.jpg",
+      "bytes": 8327,
+      "sha": "b7bd4654f1bd13221d7589cc8da7b9efe41cdc25",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/peace.jpg",
+      "bytes": 7494,
+      "sha": "a2c14aeaa783452443224bf0c5a720e5f09629e5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/relieved.jpg",
+      "bytes": 7576,
+      "sha": "84bbaa68bdf3b7d22f81bc19f7394d665d39bd07",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/sad.jpg",
+      "bytes": 7703,
+      "sha": "291d78bc0340b3d257e9720210a8cad406e399a2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/scared.jpg",
+      "bytes": 7938,
+      "sha": "cee92aabd4ece76564e128ae07ff34aaec9144f3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/shocked.jpg",
+      "bytes": 8788,
+      "sha": "d4b7e21473e0fcac7d88718d952f0a20f7f0935d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/sleepy.jpg",
+      "bytes": 8218,
+      "sha": "4574577d1f75d6adacdc226c33e8c8e84325771b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/smile.jpg",
+      "bytes": 7443,
+      "sha": "3c05df5402b1fc58a89eadb315f21a0472b27f26",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/boys/surprised.jpg",
+      "bytes": 6911,
+      "sha": "f4bf052c6855266a0d8f4932a364ba5c4a3d3227",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/thinking.jpg",
+      "bytes": 7020,
+      "sha": "9741c165e1aebeb1f2225c17d779c13d66dc0256",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/thumbs_up.jpg",
+      "bytes": 8311,
+      "sha": "9a59b2fbc2d4f80368bf4f0168caaadfb53254a3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/boys/worried.jpg",
+      "bytes": 7979,
+      "sha": "4eb6360803c55bbea076b5bb76e95e9182cd9b6c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/brush_teeth.jpg",
+      "bytes": 44650,
+      "sha": "825ecd9070f6e7516c45cada21140dbb4a7d0691",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/build_blocks.jpg",
+      "bytes": 16303,
+      "sha": "162b1c614fa53ff591b1b2e6e930f43b569c69e9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/c06b4440b98835e2fd0f.jpg",
+      "bytes": 28217,
+      "sha": "22989eef713f8a04e0774662edcfd738f3a17446",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/c6adc66cdc1cb88f4ce0.jpg",
+      "bytes": 13721,
+      "sha": "c9dc6a1c0a6797f80371ee70d0155c4588690c4e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/c88f0326b2d3278138eb.jpg",
+      "bytes": 21877,
+      "sha": "e8398cba3be057871300eb1d7d6c9bc5953f6498",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cae318d180d4d6bf1362.jpg",
+      "bytes": 20847,
+      "sha": "73afddd3136488d47ae047120f5248a3eef76acc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cat_under_table.jpg",
+      "bytes": 13314,
+      "sha": "a37340c741b90ebbd9da7d7dc680ef05d3caf1e4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cbc01ca13054545b504d.jpg",
+      "bytes": 19789,
+      "sha": "d9e30a869fde1819fc28e192a4c6afbe383cf6f8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cd12f3d493e9f43b15d4.jpg",
+      "bytes": 15595,
+      "sha": "7e85bdef2e710bcbdd93fe263c75a98480ab1a2f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cda4a1ce48c0a1c78cd6.jpg",
+      "bytes": 15682,
+      "sha": "415c0a6e2523e10e402f2872af45c577d190158c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cdb11f55ac9f2533dca3.jpg",
+      "bytes": 18434,
+      "sha": "b22a5a71235adbadea8bada3b7d78259bd591f69",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cdca4e67b846ee6444e1.jpg",
+      "bytes": 13866,
+      "sha": "f08c3ed29386ef7427c88b07d290b5afed6e059d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cf9304bc9e461aa24c6f.jpg",
+      "bytes": 17809,
+      "sha": "7f8e820b1276a71e040be466d316e9b76c9d4db1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/cfdfd92b57af5fdea4b2.jpg",
+      "bytes": 11421,
+      "sha": "6835ee53181a9e1bf2f89186aaa595641787a557",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/climb_mountain.jpg",
+      "bytes": 17481,
+      "sha": "6255f0e0d8cd5c5f15d98984c7155d5cea48ba09",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/compare_apples.jpg",
+      "bytes": 13791,
+      "sha": "8adfb5ca2d67735a50c9f3d3c5216ef8b1db8ba7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/compare_weight.jpg",
+      "bytes": 15161,
+      "sha": "5b5e4113900bc0e3f78b33a4eaaebf7bc65846bc",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/cook_vegetables.jpg",
+      "bytes": 54541,
+      "sha": "eaffe8223d2a93dc4f74b11a41350b20caa40f93",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/crayons.jpg",
+      "bytes": 15247,
+      "sha": "9bc5e7f22dfe01886a9e9e3ddd094bbd79c444ff",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/cross_bridge.jpg",
+      "bytes": 22194,
+      "sha": "76aa0a9f32d1aa27dee5ef27be22d73014bb5bd1",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/crosswalk.jpg",
+      "bytes": 17328,
+      "sha": "2e8cb283ad3995c463228516b0d1a9cffe91ed09",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/d088be37c649a5793d3b.jpg",
+      "bytes": 17468,
+      "sha": "2a6d3e1c841a8cfc9dc33f57f8dea33527770856",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/d708e3b1c81252f66f89.jpg",
+      "bytes": 18764,
+      "sha": "d7c3fa67857520a53624f5a743f8bac5fd510f7b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/d845cec0726b187d15ac.jpg",
+      "bytes": 15779,
+      "sha": "57ba031108e76f88ed954d4dc2a6a17b76e4e072",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/d8aeaa3b49d8c59ded78.jpg",
+      "bytes": 18832,
+      "sha": "525f7ed234d1b605386080cdbfb0aa1e044853c5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/de268452234421155d12.jpg",
+      "bytes": 22835,
+      "sha": "f3d4b1cec39e487c5c9c2957d46b094772cce135",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/de4c97c7484be91f123e.jpg",
+      "bytes": 22208,
+      "sha": "a6bb57969188d94596f03abf4cc5993f54b53dbf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/apple.jpg",
+      "bytes": 4737,
+      "sha": "4621cf1ad391efe8509150a6b5d1f866963f0c28",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/bag.jpg",
+      "bytes": 8861,
+      "sha": "7347cf6320f88870e0e94c77505797ecaf7087bf",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/ball.jpg",
+      "bytes": 6998,
+      "sha": "b263603f1c890eced0ffdf7f1c47abce3223db07",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/book.jpg",
+      "bytes": 8468,
+      "sha": "48d58986608fb8a43942f00cecc4635cbdd373f8",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/cake.jpg",
+      "bytes": 5276,
+      "sha": "abe4fcced40dc89a0cfdb6e7221649b6719dad1c",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/car.jpg",
+      "bytes": 4130,
+      "sha": "dee14949cd2f58778215e39372d20a9390b0cea9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/cat.jpg",
+      "bytes": 14447,
+      "sha": "f5310f8369dde8fad754c3359e158138d0c75a19",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/dog.jpg",
+      "bytes": 17859,
+      "sha": "7fec5727d53404f16f82d75da3b7943c5381c6a2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/ear.jpg",
+      "bytes": 5876,
+      "sha": "983d2a52e62ac1ac358e155833fa59823f37e6c5",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/elephant.jpg",
+      "bytes": 16019,
+      "sha": "009272fcb812176c6ea4e4a6d29c84034184a72c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/eye.jpg",
+      "bytes": 6104,
+      "sha": "72343f6501e922d17ff1e4c72e39ba85691ee5f2",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/grape.jpg",
+      "bytes": 7713,
+      "sha": "8aa56cf9dc11a3950e58f29a916d61dc9b2cafce",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/hand.jpg",
+      "bytes": 6242,
+      "sha": "53320677b946a49d929267ba8ffd637c7ae57388",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/hat.jpg",
+      "bytes": 5639,
+      "sha": "ac235b25f3403d650b6baf5e46997c04999a65c9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/house.jpg",
+      "bytes": 6891,
+      "sha": "bb86f1e82ac6a6213a08a424c6fc79bab6afb9d1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/kick.jpg",
+      "bytes": 16134,
+      "sha": "aa081417e10659613f8f04523aef498617b6b216",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/lion.jpg",
+      "bytes": 11415,
+      "sha": "331cd50f09bd24d3c1ea4764174de84a4647cd78",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/milk.jpg",
+      "bytes": 4890,
+      "sha": "b757be4d33cf674457636225ad55fd7978c5c821",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/pencil.jpg",
+      "bytes": 5541,
+      "sha": "f177271d4fa5737c6e5802f2aa2242f335db889c",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/rabbit.jpg",
+      "bytes": 6600,
+      "sha": "bc33a68135ba3db5ebde486a2d58c712b3eafaf8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/run.jpg",
+      "bytes": 11024,
+      "sha": "557a34fb7cebce33f99f42db1fa53e170be95f10",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/school.jpg",
+      "bytes": 10262,
+      "sha": "16f42ad2d1208d4239086aa6a31bc01bed0dfcf5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/scissors.jpg",
+      "bytes": 5907,
+      "sha": "b15b773d827ef208487a2d460f91bccae70f9bb3",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/shirt.jpg",
+      "bytes": 6776,
+      "sha": "dbe40d477760179e148e49bfcb74bcdbdc5cb434",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/shoes.jpg",
+      "bytes": 6373,
+      "sha": "78ae81a329c48c0c7a91500a27ce71a64bc65ef5",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/sleep.jpg",
+      "bytes": 14653,
+      "sha": "9c3be8c07867886e1a2ce964ec9bbefa6df05ab0",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/strawberry.jpg",
+      "bytes": 4486,
+      "sha": "5ba874ffb8d4feb386dae555d550e6ba2f92d7e2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/swim.jpg",
+      "bytes": 14241,
+      "sha": "60fbefb258ecdbdd24c7abe4856e365a52749470",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/derived/train.jpg",
+      "bytes": 5410,
+      "sha": "741fbae6de666a6ed12e7ae041431317e63ac001",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/umbrella.jpg",
+      "bytes": 4439,
+      "sha": "04314bb1653d0a1dc3200a54d26e369e9d347425",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/derived/write.jpg",
+      "bytes": 14275,
+      "sha": "f3f93837e328c09afbcb8ade087cefda85081ce6",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/dog-mascot-v78.jpg",
+      "bytes": 40085,
+      "sha": "9bf8534af30e152fac172dd08932f81f20c5da04",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/e032af0a1a2c180143bc.jpg",
+      "bytes": 14434,
+      "sha": "f20a2cd90bfd3c95b6466f56b5742267a750cf58",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/e076712187a8400b5af9.jpg",
+      "bytes": 12583,
+      "sha": "c8dd531f8dab54cf90ccb4c02fd7496a118042f1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ec6e13e2449c5547566c.jpg",
+      "bytes": 24584,
+      "sha": "c424f1a1152d2686b9c5ecbe05faabbdf1dc366e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/eccdb177ef307f65dfd1.jpg",
+      "bytes": 17635,
+      "sha": "e58020cc74b5564b14afdca733c1801866ab829a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/ef4613dc20c5b1dc2bfe.jpg",
+      "bytes": 17413,
+      "sha": "10375ecf1b41e982918e7039d7a6985eaeae34a1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/animal_cards.jpg",
+      "bytes": 80026,
+      "sha": "b1442bc2a208272f04bc2a289265c41db35961f7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/animals.jpg",
+      "bytes": 70563,
+      "sha": "7c2e34b2bfaf45086866f1e4cffa7f161bbd0c46",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/buildings.jpg",
+      "bytes": 27334,
+      "sha": "cceead199424de2dba3a5f547e459d8b5f2e3f9a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/clothes.jpg",
+      "bytes": 38972,
+      "sha": "7db3fbb9bb56d43bf0391d8a10f541a9e1b078fd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/conversation.jpg",
+      "bytes": 39711,
+      "sha": "92a67d063927b8f4760699738de6330b71cde7b1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/food.jpg",
+      "bytes": 47902,
+      "sha": "7873b96d832d32f01f07e6c2dfe27b86d5f5a579",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/greeting.jpg",
+      "bytes": 82218,
+      "sha": "c32702a6329a4de6985e4a72324c63454d797f7b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/greeting_02.jpg",
+      "bytes": 55843,
+      "sha": "951c7bf7c753c1dfdf8cd80e22b7ceb74fc5ad7f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/menu_01.jpg",
+      "bytes": 99971,
+      "sha": "17fc163ef0eacbb0f1563be33862dbd9117f3409",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/menu_02.jpg",
+      "bytes": 112590,
+      "sha": "dd6eded7062957f1eba812d93a902f3ef68c3418",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/menu_03.jpg",
+      "bytes": 97397,
+      "sha": "5d2cade8bd4ba18ad74e7adc4d68593331abdbc7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/objects.jpg",
+      "bytes": 71392,
+      "sha": "a3fd186f078997fe1170812647760d99a5e5f656",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/park.jpg",
+      "bytes": 37730,
+      "sha": "d296f2ef0ccac0268eb2d342740a4f7199047965",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/school_supplies.jpg",
+      "bytes": 49523,
+      "sha": "6c9fb6cb79bf2cd4beb7c2b585fd983b312fdedc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/shop.jpg",
+      "bytes": 41985,
+      "sha": "74bda609843d40243880be47e134c1eb688c759b",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/english/sports.jpg",
+      "bytes": 57763,
+      "sha": "d8d0bcdb062679b134661546fea2e3255c44a276",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/telling_time.jpg",
+      "bytes": 44974,
+      "sha": "36d52c7ece8ee9ceeffa058e239216a6c684008e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/transport.jpg",
+      "bytes": 31546,
+      "sha": "3b449d73115973014c72fc1be47fa9d3951b4528",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/english/weather.jpg",
+      "bytes": 26825,
+      "sha": "c212e441be8feebb6f142720956251c3db9a2f08",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f053066890faf8884e23.jpg",
+      "bytes": 18833,
+      "sha": "3fe7829676a291ed43d5235202b6b08492e82093",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f0b160a29836f0f76151.jpg",
+      "bytes": 24831,
+      "sha": "ae701cd155d83a624fd581aaac27784ba5253269",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f35f4b43e11c24d26ef1.jpg",
+      "bytes": 20811,
+      "sha": "0ade40dbadea22a4f2ee5ebb8bc5cf28e431013e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f57fc899908544ed3e77.jpg",
+      "bytes": 17541,
+      "sha": "05bdf68a1c34ec5324bc4d4ee941ca766e51cfea",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f5bf459dd316c47f3196.jpg",
+      "bytes": 11754,
+      "sha": "27888a7fd493a2da530b4f5e78308d1169d94a49",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f71f133711c9de00c8a8.jpg",
+      "bytes": 15087,
+      "sha": "e4294c1b184dbfe1b4310882f37229095840345b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f788278d3ef047ad536e.jpg",
+      "bytes": 26731,
+      "sha": "a107f6921db5859d70e92474d5524ee9298211a6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f8117f391c4e1b89afb9.jpg",
+      "bytes": 22668,
+      "sha": "dd34401c585ca1a5e8956be1da7c3c70d90ea6b5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/f9e5c91b78435a3dc31f.jpg",
+      "bytes": 20380,
+      "sha": "911e9d94e90081b39900d69072bffca2d9b05541",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/fae7137f4da143f1a153.jpg",
+      "bytes": 27880,
+      "sha": "caa9e1cc364d06c187de26c789c403565aabd348",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/feel_cold.jpg",
+      "bytes": 14103,
+      "sha": "fedb1b3cce3469a9e9f30c0cebe66ca8e0bb0417",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/feel_hot.jpg",
+      "bytes": 16385,
+      "sha": "6343a56158f18dbf8cf599af778bc21cb9ac7d7e",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/firefighter.jpg",
+      "bytes": 22071,
+      "sha": "7d1cb1561ed631a963e79d1c6adbe966cd15309d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/acorns.jpg",
+      "bytes": 3623,
+      "sha": "40b982a96f3181294de53a209aa55aca98b55d55",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/alpaca.jpg",
+      "bytes": 2888,
+      "sha": "84e34b62bc2427cb9250fcfee60d0fdf1f55806b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/badger.jpg",
+      "bytes": 3852,
+      "sha": "c9513560c094be16f9a0b37d9ca65060637478af",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/badger_side.jpg",
+      "bytes": 4183,
+      "sha": "5ff774adb6856a313e93e89b0aad92d30dee1629",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/bear.jpg",
+      "bytes": 4758,
+      "sha": "875427e1a5a1278c3e7eaa2f468201f71b0a1c98",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/bear_cub.jpg",
+      "bytes": 3757,
+      "sha": "17621d45998b39d549b2bd6fe12bfbff20165249",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/beaver.jpg",
+      "bytes": 4165,
+      "sha": "ebaf53244bcc542fb5fe90f8a4ceaea34d7a5ee1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/bison.jpg",
+      "bytes": 3934,
+      "sha": "24899e39a57bf570f8883847adbfd956c47e84e0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/black_bear.jpg",
+      "bytes": 3974,
+      "sha": "b81fae76d9025ed03ecbe988ce63b78c61a4dcf3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/blue_bird.jpg",
+      "bytes": 2846,
+      "sha": "293283effc948e8e670f5d87dc3b5cc44c50f267",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/blueberries.jpg",
+      "bytes": 3074,
+      "sha": "4e286b27e7d8a587a7d43ef010e1a4a9da4540e0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/boar.jpg",
+      "bytes": 4456,
+      "sha": "926d68426e7fc3bc9165cdd58b7150cfa6d4de0a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/boar_piglet.jpg",
+      "bytes": 3700,
+      "sha": "baab2b2ee4594e4ceb4e0223f32d7b4f7d939302",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/buffalo.jpg",
+      "bytes": 3464,
+      "sha": "780e463017a18bbfc0b9af7681449f7b7a5cd94a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/cave.jpg",
+      "bytes": 3639,
+      "sha": "d16d6d405504e7f06355d26bd34647f978a1c871",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/chipmunk.jpg",
+      "bytes": 4676,
+      "sha": "71e5dcf1aa62f0a25777c9d9462b9c8b26426dfd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/cow.jpg",
+      "bytes": 4545,
+      "sha": "12140abc0215e7ebf913a59883968a0d6761aebe",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/crow.jpg",
+      "bytes": 2656,
+      "sha": "4164e136f405d0832e1ca9e588b427c6ae2cbe63",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/deer.jpg",
+      "bytes": 5593,
+      "sha": "4372f779d18038b8410bbb2fc90e76630e2153e3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/donkey.jpg",
+      "bytes": 3186,
+      "sha": "f330cc49c81004937deee0d68f0bd3776d3d063d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/eagle.jpg",
+      "bytes": 3402,
+      "sha": "07c2c9a7eb7d6a22e445cb3eeaf9ca72ddfcb10a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/fawn.jpg",
+      "bytes": 4037,
+      "sha": "4127688b91b53004e6624112be409c4fc8000cb0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/flowers.jpg",
+      "bytes": 4457,
+      "sha": "235e9d6866109624bec8897de015c0c11fd2a43d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/flying_squirrel.jpg",
+      "bytes": 4350,
+      "sha": "c66e1013d9d6be88fbf1ceb40a1c4f54e87682ac",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/forest.jpg",
+      "bytes": 4129,
+      "sha": "21ce0d42298b78332f7ea873e1a4023455e9b550",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/fox.jpg",
+      "bytes": 4673,
+      "sha": "326d5e6d027bd4ef036b6dd4c04ebc4c920048d0",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/frog.jpg",
+      "bytes": 3277,
+      "sha": "bc331ad461510aadec06e8a16444a369182a5fab",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/gecko.jpg",
+      "bytes": 3373,
+      "sha": "afbfe1ecf92677ae542b65742c1303fad617b244",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/goat.jpg",
+      "bytes": 3111,
+      "sha": "51c0f6279465afc77074d2c1c7243c84403709e6",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/goat_white.jpg",
+      "bytes": 3274,
+      "sha": "2d158af6b1edc650806604129dea1d66dd0f7b2f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/grasshopper.jpg",
+      "bytes": 3259,
+      "sha": "66b1abba0da1c21da3659c179c5f899842bfa456",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/gray_rabbit.jpg",
+      "bytes": 2278,
+      "sha": "994de38c18b820b1ac95d2775552162ffab5c4ec",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/hedgehog.jpg",
+      "bytes": 3945,
+      "sha": "c2b5de92fada257350d85086179df0b07dc24bee",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/hill.jpg",
+      "bytes": 3387,
+      "sha": "eabb715c7d0a954d900260904e2cdc821fe197bb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/horse.jpg",
+      "bytes": 3990,
+      "sha": "a829594d88b9700c84922308d05b40fdf13f189f",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/ibex.jpg",
+      "bytes": 3731,
+      "sha": "5e2b096c2dd64e5536d53c8c1da5774e8e1f38c4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/kingfisher.jpg",
+      "bytes": 3239,
+      "sha": "ac7951020233c0bf103bb7a2dd0fded7cf47d037",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/ladybug.jpg",
+      "bytes": 3378,
+      "sha": "476fcfc2921d6f051fbb0085bebe2c346dc6815b",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/lizard.jpg",
+      "bytes": 3058,
+      "sha": "864c94d208f9ab714da64c09d394a13b9e588d31",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/lynx.jpg",
+      "bytes": 5178,
+      "sha": "004555469ae33eec1e3930fa35e160fca308a4db",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/mole.jpg",
+      "bytes": 3869,
+      "sha": "743f0b615669a9a98d51cf9549e984fe08b8cd61",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/monkey.jpg",
+      "bytes": 3576,
+      "sha": "96bb4a1a5e3366a78e145aeccadde3593082d3ac",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/moose.jpg",
+      "bytes": 4060,
+      "sha": "7230eb212bcf9155dff59d83524565d142c98bc7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/mountains.jpg",
+      "bytes": 4659,
+      "sha": "16fab088371898538c8ee7c83c6be70b7bad803f",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/mouse.jpg",
+      "bytes": 2975,
+      "sha": "2fd36ad4cef3014c08fdb5e0b0983d03f3dc4764",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/mouse_acorn.jpg",
+      "bytes": 3437,
+      "sha": "9049b9992ae5cf4816ad056d39c35d0c0f878c8c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/mushroom.jpg",
+      "bytes": 3631,
+      "sha": "615dfb349bc7cb2e7ab9a664f464212753f12222",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/otter.jpg",
+      "bytes": 4633,
+      "sha": "c656cd2b8aca6a0adb9a1d299cf4f418e95de6cf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/owl.jpg",
+      "bytes": 3618,
+      "sha": "8e5f3fd81866f1830061f374df9ababb3aefe2da",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/pheasant.jpg",
+      "bytes": 3300,
+      "sha": "2a9cb7d8f3e1447561bc9db5ed68b0ce32184391",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/pig.jpg",
+      "bytes": 2791,
+      "sha": "6d63bf79e691e3a697f4f783a323b4d70643507a",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/pinecone.jpg",
+      "bytes": 3389,
+      "sha": "3e4f848b7bf1db809a566ac708ea16378dd1b1ab",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/ptarmigan.jpg",
+      "bytes": 2026,
+      "sha": "ba66fb28adf19eb078751f5fec41fab2623bcdaf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/rabbit.jpg",
+      "bytes": 3138,
+      "sha": "bb3940a4016df616d3b08f56314c82c3e717207e",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/raccoon.jpg",
+      "bytes": 4802,
+      "sha": "4655469fb796e99016a38a223044b383b856fbfe",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/red_panda.jpg",
+      "bytes": 4792,
+      "sha": "e28ef7f7f59478a91eb566b822fcd1c80ed24557",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/rhinoceros_beetle.jpg",
+      "bytes": 3435,
+      "sha": "48e3231ec762233fb5088c8b4a5ca6e03ac73ba4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/river.jpg",
+      "bytes": 3638,
+      "sha": "31ee483265bca00e89687ab5f2c225749b2b04a9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/salamander.jpg",
+      "bytes": 3930,
+      "sha": "50c79aeb02892e6747627383aab69ffba44542b4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/serow.jpg",
+      "bytes": 3714,
+      "sha": "f3a2bb37e2913d89496142f97c931fe28e94718f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/sheep.jpg",
+      "bytes": 3429,
+      "sha": "7a52140bd4d5c5971f466556f84394b92a441b3d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/shiba.jpg",
+      "bytes": 3548,
+      "sha": "8ab9b6c9bd171a216b046ef4e2cd2c4e73bbb9e9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/shrew.jpg",
+      "bytes": 2631,
+      "sha": "7e74665bfd97801bf2bf549598215bbe94b45de9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/snail.jpg",
+      "bytes": 2803,
+      "sha": "3ea60fad60efad6a03f6642a9997fdff121bd523",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/snake.jpg",
+      "bytes": 3127,
+      "sha": "45a504d9a08036267df9dc67a8f58c45731fe68d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/sparrow.jpg",
+      "bytes": 2944,
+      "sha": "a637650a5ea47dac0859802e7b78cf167a8dff7e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/squirrel.jpg",
+      "bytes": 4245,
+      "sha": "000c80eb5d5555bbca1c0c8e304b596d0ba6346f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/squirrel_red.jpg",
+      "bytes": 3590,
+      "sha": "9774d071798705bb7a321eda86a7283d389ce11f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/stoat.jpg",
+      "bytes": 2347,
+      "sha": "f940a26ac6b0797e8ccded544f94cd0d61df0cdb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/stump.jpg",
+      "bytes": 3030,
+      "sha": "2d1d2b0f169f029a0d4c55872ae4520770c7dcd9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/forest/tanuki.jpg",
+      "bytes": 4865,
+      "sha": "6d5d28088fa3b012cd7abbdb83fee4d061c6a00d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/tanuki_yellow.jpg",
+      "bytes": 3718,
+      "sha": "f4d9295f4e4ff16eeed43e42cc03ef1e963f2735",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/tit.jpg",
+      "bytes": 3281,
+      "sha": "1946d30c518fd382f291cceed30665979e7857af",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/toad.jpg",
+      "bytes": 3610,
+      "sha": "7197cb1cfa67b7ea9e16474d55522b9cd32a15a3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/waterfall.jpg",
+      "bytes": 3740,
+      "sha": "77a912e2b17193e96a6b7217769d71679228f3b3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/weasel.jpg",
+      "bytes": 3864,
+      "sha": "8e43ec81206f70f5fa1ec674dca520b420a5949f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/weasel_side.jpg",
+      "bytes": 3328,
+      "sha": "b1b7676595da2c05979e80672b7679910c0b34cf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/white_fox.jpg",
+      "bytes": 3197,
+      "sha": "edf01ede91b0eb4040b9a222404e363d1ae4ea35",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/white_rabbit.jpg",
+      "bytes": 2255,
+      "sha": "49689c125b7f5f0c2eefdced305a2bb88dd291a2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/wolf.jpg",
+      "bytes": 4254,
+      "sha": "e3cabf86a7d890ef37a4bc8f4fa4cdd510254abe",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/wolf_gray.jpg",
+      "bytes": 3940,
+      "sha": "8abf5adf92b6c20459bfbef0bfdd22bd436aa2fe",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/forest/woodpecker.jpg",
+      "bytes": 2889,
+      "sha": "07e2663dccddced054a8d71a5f6a6f79bdae2e1a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/freeze_water.jpg",
+      "bytes": 11209,
+      "sha": "f4c32e25a0d13f33ab6730eb102fe06857179ea0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/angry.jpg",
+      "bytes": 8769,
+      "sha": "b24e20c3066c25c3673d92987c30ec2e91533c8c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/cheer.jpg",
+      "bytes": 7737,
+      "sha": "f4fd02e0ee2768e3e1d49a0df5e2f94201d5a428",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/confident.jpg",
+      "bytes": 7612,
+      "sha": "1328ec6a2f67cd7b491c881a8fa419d9917db377",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/crying.jpg",
+      "bytes": 8870,
+      "sha": "0f7cae8880ed1937353f354faf6d6243962e75da",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/girls/delighted.jpg",
+      "bytes": 8649,
+      "sha": "28f01c0a66b28584f28cf49027bc2f97b92c2ceb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/gentle.jpg",
+      "bytes": 6657,
+      "sha": "50ca26a1c0ef8008b47eeaf717ad6f33585db7c4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/idea.jpg",
+      "bytes": 7443,
+      "sha": "d3846b24480bae46446fb42c77a5a5a0079f7993",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/laugh.jpg",
+      "bytes": 8021,
+      "sha": "6636ea2ae21f7fa7c154d99018dab319bee6204d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/love.jpg",
+      "bytes": 8255,
+      "sha": "88c4c910abdba26ea88e34f92b2ccac915b60d32",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/peace.jpg",
+      "bytes": 7473,
+      "sha": "1c484330579455327149e70aef80a4815fe8790e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/relieved.jpg",
+      "bytes": 7391,
+      "sha": "11e71c76019a36999cac660bb0c05d895a822182",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/sad.jpg",
+      "bytes": 7657,
+      "sha": "4c02e3b315aabab1a32d5b6880accc740c9b9d6f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/scared.jpg",
+      "bytes": 7474,
+      "sha": "52d7043f54d45d8204445db7a81e0cca5d85757c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/shocked.jpg",
+      "bytes": 8669,
+      "sha": "fd9da5d4288e9cbb55bdb36cd8be2202161da837",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/sleepy.jpg",
+      "bytes": 8235,
+      "sha": "5705b719e290f609b0adbcba9eddedf0ff5440b9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/smile.jpg",
+      "bytes": 7980,
+      "sha": "7066e39a329c4eb6bdd3c69af6b763d3c2fb8894",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/girls/surprised.jpg",
+      "bytes": 7237,
+      "sha": "8c56c8aa55c6320551ee652c1fb182574d96428d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/thinking.jpg",
+      "bytes": 7286,
+      "sha": "218f4440159f854b8cc7846d13d74a0232e153a4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/thumbs_up.jpg",
+      "bytes": 7685,
+      "sha": "018bb63ac18635777e545b4961340c31521d5c0f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/girls/worried.jpg",
+      "bytes": 8056,
+      "sha": "88fdd8f75e870a91b3c32f63e3880e72c681a04f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/hang_laundry.jpg",
+      "bytes": 15328,
+      "sha": "f7492d5a4aa1e11a204a171711e778d3589c1f5c",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/ice_in_glass.jpg",
+      "bytes": 12141,
+      "sha": "5c5293afb5a3004ea1446af7a64cf1d19b13f037",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/apple_story.jpg",
+      "bytes": 102622,
+      "sha": "2743536527eb934447fb2071e0490c96e9b7f750",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/japanese/daily_routine.jpg",
+      "bytes": 154781,
+      "sha": "d089625ae530b4a60e3102e562a005d17f576ea6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/desk.jpg",
+      "bytes": 49572,
+      "sha": "816df82a92b538bc17cdd243c9dab35e02e13e4b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/menu_01.jpg",
+      "bytes": 85878,
+      "sha": "58c02d6d05ad867bfc53acc5b01e1cf4025389c7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/menu_02.jpg",
+      "bytes": 100665,
+      "sha": "89caba73cf9c76991ea5482ef873556af3c08ab3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/menu_03.jpg",
+      "bytes": 109826,
+      "sha": "6649710b490c2ffb73e6c3cadda35f8054feb115",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/playground.jpg",
+      "bytes": 56583,
+      "sha": "b1cd565e6f9a46f176c7a198c72d141e4915c955",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/rabbit.jpg",
+      "bytes": 58402,
+      "sha": "0258a4ee9cc3164d60829f26e1e4eb1644877b09",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/rain.jpg",
+      "bytes": 88628,
+      "sha": "d526c73cb56d7a5a33750fd4a314ea39493812c0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/japanese/reading.jpg",
+      "bytes": 114996,
+      "sha": "0c61c52947459cfba4a6bc32c2c641a5cfec0338",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/jump_hurdle.jpg",
+      "bytes": 17515,
+      "sha": "8f63334336e318194fb105a4ebd537cf999dd9ba",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/long_short_pencils.jpg",
+      "bytes": 10286,
+      "sha": "0fb62ecaf5fe6c768268fde0f5eca39868e86763",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/magnet_paperclips.jpg",
+      "bytes": 14464,
+      "sha": "b135b0ead8d2eb1bc8dd4e8710ec6882549c1e88",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/manarobo_face_encourage.jpg",
+      "bytes": 12469,
+      "sha": "c56135e996f0037a5884d34aa3aa0f35463fb028",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_face_happy.jpg",
+      "bytes": 12571,
+      "sha": "a08f246a0590986f4ec80e6471a35de14a883d2a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_face_ready.jpg",
+      "bytes": 11252,
+      "sha": "cd784486966ba1feffb09b2ea296a1ccc2eaf8f9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_face_surprised.jpg",
+      "bytes": 10675,
+      "sha": "6a5f0b78a6b52ebd08503963921d10b4c4d69577",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_face_thinking.jpg",
+      "bytes": 11751,
+      "sha": "4d1f149ae490a5f31f39b5a19b381adc9b06d1e9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_main.jpg",
+      "bytes": 90372,
+      "sha": "2cb5114c5d5a01c047cae0da4043ab7736f59952",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_reading.jpg",
+      "bytes": 68232,
+      "sha": "0753b810648254ff7953cd98ea8762444865c6ad",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_stage_01_egg.jpg",
+      "bytes": 13041,
+      "sha": "19485b85ed6e5bffec8cc2e685bef25a3ddec45a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_stage_02_baby.jpg",
+      "bytes": 16330,
+      "sha": "b2972c553ec170644ff512697216af10f9f08e3e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_stage_03_learner.jpg",
+      "bytes": 23035,
+      "sha": "294afd108108c9cd7d240939d0560eb65aaf257b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_stage_04_professor.jpg",
+      "bytes": 42928,
+      "sha": "021018f3fcec6abc2f4f9624b74bcd78c61276cd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_subject_english.jpg",
+      "bytes": 17950,
+      "sha": "0523afad67bea6206f6cf895e5fa6a5fc1a6d45c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_subject_japanese.jpg",
+      "bytes": 16230,
+      "sha": "bd6d0f9b6415d7fdc6ae2f5821c35045d281c513",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_subject_math.jpg",
+      "bytes": 18701,
+      "sha": "3b94b7fba1515ad52a8d3ede323c83b10b27cd79",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_subject_programming.jpg",
+      "bytes": 17621,
+      "sha": "d8a182e644f63bfc5acd6c9843b050320e514932",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/manarobo_subject_science.jpg",
+      "bytes": 18505,
+      "sha": "1e76aa46e293f055e515e20428813774cf2dda6f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/apple_count.jpg",
+      "bytes": 81508,
+      "sha": "b2bb28d8edf5827f7127285cf5d323b019d49b54",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/bakery.jpg",
+      "bytes": 71573,
+      "sha": "8204605d00b92a245d1accf3d8d9679fcf73b1e0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/balls.jpg",
+      "bytes": 89042,
+      "sha": "63ca57e14c428e6b07624a5365e0dfe0843169c5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/beads.jpg",
+      "bytes": 77831,
+      "sha": "d937321023078ffd93703d32a3a10707956932cf",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/blocks.jpg",
+      "bytes": 57038,
+      "sha": "4966716a512307a88cb7778b4bb72fcc453a52d4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/clock.jpg",
+      "bytes": 85533,
+      "sha": "b7c15720d0a31d2b6f065d7009a781d100e4fc71",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/clock_large.jpg",
+      "bytes": 42122,
+      "sha": "01c1d91c77b76a38653e6e6380525c14c6c37bd8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/coins.jpg",
+      "bytes": 51745,
+      "sha": "0761cc42a9cda64c0181ed15bb195d4c1dc7f93c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/compare.jpg",
+      "bytes": 84510,
+      "sha": "09e973d16c19024d7e1270c9d59b4b2c3eccfe55",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/menu_01.jpg",
+      "bytes": 97749,
+      "sha": "8e57de4ba3fbec70985fdcd6a24bf5825e1c869d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/menu_02.jpg",
+      "bytes": 95092,
+      "sha": "9f47aee567646b7da58ba3c48100b3de61624a1b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/menu_03.jpg",
+      "bytes": 108027,
+      "sha": "b7e3763bfd27c7931b68a1ee4ea7d41b94cbb688",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/pencils.jpg",
+      "bytes": 89215,
+      "sha": "04b8e588a69038377cdd414c0b58ce218c7e696b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/ruler.jpg",
+      "bytes": 72415,
+      "sha": "6cb835f6c3e7486b3a1e0fb775cc62c1cacc65e6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/math/shopping.jpg",
+      "bytes": 98900,
+      "sha": "d1e0b7b3cfba576e1c9a8f966cfea8879e2eb0d2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/measure_height.jpg",
+      "bytes": 13891,
+      "sha": "c42cdef159b04a355c35ab6a68ae9328111d6488",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/melting_ice.jpg",
+      "bytes": 10313,
+      "sha": "581562f4913da723bac5c6683b0dc94698f53454",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/observe_moon_telescope.jpg",
+      "bytes": 17500,
+      "sha": "f66d66199e180ae26f11fa4cf3ceb23e2d91c4f0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/pin_picture_on_wall.jpg",
+      "bytes": 16041,
+      "sha": "0a5b72b986a1780d98edf3df4ce850002f3bddbc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/playground_slide.jpg",
+      "bytes": 14919,
+      "sha": "7ed20afbecc90c66cdb3c2af1ef5b75659e3e5a7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/post_office.jpg",
+      "bytes": 13225,
+      "sha": "860f110f20917abdd2678301447725d8ad5efdb6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/programming/menu_01.jpg",
+      "bytes": 81332,
+      "sha": "9b925020576bbe55354599e8e59ad77e9dab011e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/programming/menu_02.jpg",
+      "bytes": 89095,
+      "sha": "c9415f73e09ca86e627f80c2a4edcfbddf75d9dc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/programming/menu_03.jpg",
+      "bytes": 87434,
+      "sha": "d2e42e8a2f0a477c9b57a854194287de427a9f01",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/programming/robot.jpg",
+      "bytes": 44023,
+      "sha": "bf24d6402af5c8d224a7fe2c56119bbbb0cd0e49",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/rice_ball.jpg",
+      "bytes": 7631,
+      "sha": "59a0a10407ea64cd42ae35f810651c3c1f566559",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/body.jpg",
+      "bytes": 125214,
+      "sha": "40611bd3b409c49597edb1dee1be62dcea4e66c7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/butterfly_ladybug.jpg",
+      "bytes": 51367,
+      "sha": "92a86e12a5a17327e131a19c34ee0a060e16f014",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/growth.jpg",
+      "bytes": 48095,
+      "sha": "bcebf20dc2f3c9c677ef2f5eb010027e03ebf226",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/insects.jpg",
+      "bytes": 143046,
+      "sha": "9befd84e699dcfac06b47d2755b80ad6c0966c28",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/menu_01.jpg",
+      "bytes": 100037,
+      "sha": "48bb4d457ec4fae1b3ea786cb66cd3a00aa9519c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/menu_02.jpg",
+      "bytes": 100390,
+      "sha": "aa3037187e3a7ff0ad1235909bea909df7e08295",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/menu_03.jpg",
+      "bytes": 111322,
+      "sha": "4cd819d64d5e2ca0de5a94e8f2e898fbb487a3e1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/plants.jpg",
+      "bytes": 136642,
+      "sha": "a6c0cbb6b1b472c8dddef3326370f3b340a3e96a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/solar_system.jpg",
+      "bytes": 69794,
+      "sha": "2f882ddce50daf6b95710908e636b48060a95136",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/science/space.jpg",
+      "bytes": 134295,
+      "sha": "fb2332960f30b96d53ade66730d68c6f4675f2e8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/anemone_green.jpg",
+      "bytes": 3811,
+      "sha": "0a5762d79fd2446e40f03dd146dc712a1e3d4957",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/anemone_orange.jpg",
+      "bytes": 4387,
+      "sha": "72a5489bcc08df4bd58aee0cedf44e90a40e4fe4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/anemone_pink.jpg",
+      "bytes": 3631,
+      "sha": "8352335869ba75b0b670017f9537df89b94c479a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/anglerfish.jpg",
+      "bytes": 3965,
+      "sha": "de3312e205af37e7f91221c42b7a6c00cb8dfd43",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/bannerfish.jpg",
+      "bytes": 3672,
+      "sha": "9dffb3af7943be0bab80d83c85fcbef65a38a2b8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/blue_tang.jpg",
+      "bytes": 4153,
+      "sha": "ec9895a783bac7c2fdbb1da9b9b8bb032f133b9e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/butterflyfish.jpg",
+      "bytes": 3734,
+      "sha": "0e1303c454984fabe343d49f44129205018980ac",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/clownfish.jpg",
+      "bytes": 4778,
+      "sha": "ec1b9e2189f10579c62548f57b218c40b137894d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/clownfish_reef.jpg",
+      "bytes": 6900,
+      "sha": "98e1565e32306ea1e3fc356260c431462aed9ccd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/coral.jpg",
+      "bytes": 5592,
+      "sha": "ce657797c4a9541ad134ec14630769a0be8ea363",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/coral_branch.jpg",
+      "bytes": 5095,
+      "sha": "1b4400a2c3b4850b6481ed87b5f54c88abe9ad88",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/crab.jpg",
+      "bytes": 5377,
+      "sha": "09fb04edf2964f77c4c19ed68d86f41942f77ee9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/dolphin.jpg",
+      "bytes": 4148,
+      "sha": "c54e71f85877e6d9e418b01ddf56e9a733800715",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/dolphin_small.jpg",
+      "bytes": 3129,
+      "sha": "3fb19172c042d10f55d3e4a0c1da6713a1b9d6fa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/eel.jpg",
+      "bytes": 3062,
+      "sha": "226e960715b7032ce90a6841403c9214f77ac57d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/emperor_penguin.jpg",
+      "bytes": 3905,
+      "sha": "22fb90993cdf80bc8aa9ade107d0ac4533a570a2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/fish_blue.jpg",
+      "bytes": 3456,
+      "sha": "09e575583e23a73224d554f169bc1efc03ac4540",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/fish_silver.jpg",
+      "bytes": 2854,
+      "sha": "13117acf2da24bf7584638d4e0517420fdb513fc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/flatfish.jpg",
+      "bytes": 3584,
+      "sha": "b1ae75d8060f7a9c6656107ed8e824681db38152",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/flying_fish.jpg",
+      "bytes": 3191,
+      "sha": "3f2ac680cf7d641bc1b166b20f66a52592b2d352",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/garden_eels.jpg",
+      "bytes": 3659,
+      "sha": "2d498c1056d13144193e276febb8aa511083e337",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/giant_isopod.jpg",
+      "bytes": 2935,
+      "sha": "f33b1d388f4c625c91ca9b72ef6edf08e6894ab5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/hermit_crab.jpg",
+      "bytes": 4259,
+      "sha": "480111fd5f7a4fb57200a454dceb79c22c259080",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/island.jpg",
+      "bytes": 4644,
+      "sha": "fd376d6b96348a78d6ccad53fd16e9031891ea9e",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/jellyfish_blue.jpg",
+      "bytes": 3644,
+      "sha": "abc6d709f4269a6cd2566c5032f5eab58e985f89",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/jellyfish_pink.jpg",
+      "bytes": 3050,
+      "sha": "5d74d1830175563b95aea5b5af88e219d9fda98a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/jellyfish_purple.jpg",
+      "bytes": 3933,
+      "sha": "6e6e09487ce2b23c8c55247b487accee67b4a849",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/kelp.jpg",
+      "bytes": 3775,
+      "sha": "c8f9bde9ba08d367cd3d2243884497ecb2ff0b39",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/lionfish.jpg",
+      "bytes": 5486,
+      "sha": "1c383568cedce61fcd049563b70a716792b584bd",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/mackerel.jpg",
+      "bytes": 2896,
+      "sha": "3640fb160aa9c237c4cda326d015cd012d8555f1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/manta.jpg",
+      "bytes": 4078,
+      "sha": "31d69f6425b0df8f2a174f65ec9ac41159b5982c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/nautilus.jpg",
+      "bytes": 4581,
+      "sha": "62b9ad63606c4d95605ff3ff9ba5af3f1f801be7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/octopus.jpg",
+      "bytes": 4766,
+      "sha": "0711c87d730d869056f2d50b1a34cb2c801cea9b",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/orca.jpg",
+      "bytes": 3711,
+      "sha": "5acde96407e224728679c04c953cc528cbdebef9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/pearl_oyster.jpg",
+      "bytes": 3395,
+      "sha": "25a0b36aa829fbffa70bb9ffc6d67c2d492bf9f2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/penguin.jpg",
+      "bytes": 4511,
+      "sha": "1fe93633e545f17fa4b2b35b8f9ab25de94d2f7f",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/porcupinefish.jpg",
+      "bytes": 3589,
+      "sha": "718727838d41ab352e23c78a8d82763fef18f337",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/pufferfish.jpg",
+      "bytes": 2946,
+      "sha": "290f885aeb4fac982924dd200669a20cfd88a4d8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/ray.jpg",
+      "bytes": 3657,
+      "sha": "61aaaf7670ea31c3a83310a7ed7dbb832a0d7816",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/red_squid.jpg",
+      "bytes": 3258,
+      "sha": "b925da2bb2cd6d2bebd7bf87d949fb75baca7382",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/reef.jpg",
+      "bytes": 4975,
+      "sha": "d6a4258feef4b892c2a393c890e7b8135e3219d9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/reef_fish.jpg",
+      "bytes": 6964,
+      "sha": "7a1d82d1bf4f0df313a5599d0c607d3d0b88ac20",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/rock_starfish.jpg",
+      "bytes": 3053,
+      "sha": "0fd3df2f64e883b13a5d229ac7462914f9abe3ba",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sandy_bottom.jpg",
+      "bytes": 4686,
+      "sha": "5ae33d1e7d147ae8e096da1e3dcfa29f3a32331f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/scallop.jpg",
+      "bytes": 2911,
+      "sha": "58bc38f2a6433755813d9ffe502dd69e6339420b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/school_of_fish.jpg",
+      "bytes": 3499,
+      "sha": "cc9bfbdf848e2857ac50a6e2cf8f42aad4199649",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_bream.jpg",
+      "bytes": 3273,
+      "sha": "0283d5036127f7eaa1ef4422e62c293aec385761",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_cucumber.jpg",
+      "bytes": 3145,
+      "sha": "ae8a6a1bb3d0c21d6516a646dc3208f940267587",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_dragon.jpg",
+      "bytes": 5470,
+      "sha": "4724d6c94638a5a2e6448c974e1b6f8bc2b37395",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_lion.jpg",
+      "bytes": 3225,
+      "sha": "76e05938e03cfdc14fe38114b8a2ea1f196fe849",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_otter.jpg",
+      "bytes": 4375,
+      "sha": "5f3d1f8d5017bb341288d56357bc187100ba012c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_plants.jpg",
+      "bytes": 4699,
+      "sha": "06612a755050953936cc6cef8218a0414e97b832",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_turtle.jpg",
+      "bytes": 4350,
+      "sha": "9fc3ba6dbbd315075896c10a7b9cd849fab18178",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sea_urchin.jpg",
+      "bytes": 4097,
+      "sha": "9d6edb27c920345bab3a0aed0d18527f4758c553",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seabed.jpg",
+      "bytes": 6334,
+      "sha": "2cb4666e9bcf4faaeb4fdb228bf038a5237180ed",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seahorse_purple.jpg",
+      "bytes": 2446,
+      "sha": "6fc43e26f6ccfff930545b4fc723502cd6b48236",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seahorse_yellow.jpg",
+      "bytes": 2490,
+      "sha": "c5d3e8c5542a6af160a7749de15534f0b0c68ab8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seal.jpg",
+      "bytes": 2668,
+      "sha": "2b0d84c789ee4e81afa7b1228b506101bb67c35d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seal_pup.jpg",
+      "bytes": 1837,
+      "sha": "4c24793757dc7c46b593360da7dff402c182a6a4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/seashell.jpg",
+      "bytes": 2332,
+      "sha": "793f9b1781aa7072cc3dcc27b21715c81aed226f",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/seaweed.jpg",
+      "bytes": 4025,
+      "sha": "3d18424062b35cae3bc205227c3991ef072b834b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/shark.jpg",
+      "bytes": 3528,
+      "sha": "d917624960deefceb8babd1867a1c5b4faf4e489",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/shell_animal.jpg",
+      "bytes": 3477,
+      "sha": "0e88424bdfbdecdbc488d8f0931db25c7438076c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/shrimp.jpg",
+      "bytes": 4556,
+      "sha": "026a02b9a6f939fbf94b95b51acfcb17ba89475b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sponge_green.jpg",
+      "bytes": 2596,
+      "sha": "b84f9ce0ebfd2c896cf4870d3c2b90bb3e11bfb2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sponge_purple.jpg",
+      "bytes": 2708,
+      "sha": "49c6a3d94942937186344eeee0776eeac3fa0b46",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/spotted_fish.jpg",
+      "bytes": 3799,
+      "sha": "545b4b5086ad35eb798c580e7c0887a731123bd4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/squid.jpg",
+      "bytes": 2767,
+      "sha": "19d0a7c5f7f6122d31a8f7a196e3baf3cea08d73",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/starfish_orange.jpg",
+      "bytes": 3418,
+      "sha": "56965adf67f81cc6614718077530c4148403a85b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/starfish_yellow.jpg",
+      "bytes": 2913,
+      "sha": "e4c4d2c4c81b32086468e52a9ae186badc6f7ac5",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sunfish.jpg",
+      "bytes": 3393,
+      "sha": "f5315399de6dea4761770e1c826b9eb5b78899fc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/sunlight.jpg",
+      "bytes": 4552,
+      "sha": "31c904751dd8a440c7cdaf92d9baab2021dd6b50",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/tuna.jpg",
+      "bytes": 3980,
+      "sha": "e022b3e3d7db1afcd0e74ffb910710046a59639d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/turtle_small.jpg",
+      "bytes": 3314,
+      "sha": "19cf0bcf2fee08e3e2b1f2cda3227db3357c5d4e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/underwater_cave.jpg",
+      "bytes": 4667,
+      "sha": "dc93e5e406b50de6d45be95c78a7daf2733b9b10",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/walrus.jpg",
+      "bytes": 3720,
+      "sha": "0621196094f240ad76b063bdf169cf6901fc58fe",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sea/whale.jpg",
+      "bytes": 4920,
+      "sha": "a246c1880715f8c44d13722d54f0fba3d397169a",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sea/whale_shark.jpg",
+      "bytes": 6002,
+      "sha": "66b695aa10f464862ed1cd81a0218ca076c89f67",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/seed_germination.jpg",
+      "bytes": 11220,
+      "sha": "e9bf4fdcffbf9d8f740ad993219e191260731854",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/airplane.jpg",
+      "bytes": 4768,
+      "sha": "01e17259bc7236094fb563c5e0e87238ba2884e8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/airship.jpg",
+      "bytes": 4045,
+      "sha": "39a2a2b7ef5d9fa6686e367f215c3be876cd2954",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/balloon.jpg",
+      "bytes": 4622,
+      "sha": "e7850ece60a5e889d74b89f6f9cbbbac5324ca04",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/bat.jpg",
+      "bytes": 3827,
+      "sha": "4eb6ff2f2a70750ae32c8f88414d3f052a02f7cd",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/bee.jpg",
+      "bytes": 4685,
+      "sha": "e9b5e026125429948b1a149c5874ac73fe54766c",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/blue_bird.jpg",
+      "bytes": 4716,
+      "sha": "25784eef4380d34b1ce23e87ea054370b721d00e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/blue_butterfly.jpg",
+      "bytes": 4611,
+      "sha": "36606fee6e6966e74108d868e7a19b80aaa1069c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/carp_streamer.jpg",
+      "bytes": 5711,
+      "sha": "0cf02d228fbdcb452f0de876421fa789722c6243",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/cicada.jpg",
+      "bytes": 3603,
+      "sha": "f6d7fff4398ec2bab489b58c49a92963e83f058e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/clouds.jpg",
+      "bytes": 4405,
+      "sha": "f9961a06f798c3def1677f481943808c874f46c8",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/crane.jpg",
+      "bytes": 4998,
+      "sha": "96696f2456371ab7bcb1f9de51c9611900e16c7e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/crow.jpg",
+      "bytes": 4251,
+      "sha": "5647d23beee7da65ab839abe16bfea977114ec5e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/dove.jpg",
+      "bytes": 5093,
+      "sha": "39de92262def48f0115cfb7a7b4aa2b52c44df9e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/dragonfly.jpg",
+      "bytes": 3581,
+      "sha": "7038952fe5d42e6ac6d71155d518cb250824660e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/duck.jpg",
+      "bytes": 4778,
+      "sha": "ee6c66ce94cd8be0c42c73ccd69599eae4259560",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/eagle.jpg",
+      "bytes": 6999,
+      "sha": "42d28509f46c13253b27694df3ff2a86cdec2f0a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/falcon.jpg",
+      "bytes": 5577,
+      "sha": "b8726499f4febf7cc431f8b7e0b0d43ddcc64985",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/firefly.jpg",
+      "bytes": 2963,
+      "sha": "f962791bb5c15167a1e22a4ae3936dd0b57c9348",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/flying_crane.jpg",
+      "bytes": 5044,
+      "sha": "853b9b0c2672bf07e9bdc5ec05c005ab6617af11",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/flying_gull.jpg",
+      "bytes": 3642,
+      "sha": "8a4827d3cb97114de6d5834e9d98e5199bb1d8a7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/flying_hawk.jpg",
+      "bytes": 5047,
+      "sha": "04232dc19ce08725cd5f4c1c77b57bf5e0ee2626",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/flying_squirrel.jpg",
+      "bytes": 4998,
+      "sha": "c5548d04278522c116071ad42e8d85a086f0b009",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/flying_swallow.jpg",
+      "bytes": 4314,
+      "sha": "0a69faf6d2ad862b38b0c60597b0b9bce9ca98af",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/full_moon.jpg",
+      "bytes": 3928,
+      "sha": "c7cf94ca713ce5aada555c782fe91c5f2effaefd",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/grasshopper.jpg",
+      "bytes": 3887,
+      "sha": "1ffab4ea7cdcf5d00bbdd0461c3f45856b94da32",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/gull.jpg",
+      "bytes": 4159,
+      "sha": "0c5b7094b592e24e578b3206bf25ee2d8164464d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/hawk.jpg",
+      "bytes": 5657,
+      "sha": "7422017ad9b2847411062c37eec6ea68c70af2fa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/helicopter.jpg",
+      "bytes": 4442,
+      "sha": "d0f2de9c48980e762a9d997dec6a967384af73f3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/heron.jpg",
+      "bytes": 4529,
+      "sha": "a02480cf8f341dc2d579a2fa2a6e946d6a2a06f3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/ibis.jpg",
+      "bytes": 4173,
+      "sha": "fc78c6a7289369937c17bce22641d4159718fb26",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/kingfisher.jpg",
+      "bytes": 5578,
+      "sha": "383c4f8aad851e8df74e7095b5a1718bcfd4a2bb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/kite.jpg",
+      "bytes": 3912,
+      "sha": "5cc55902f3ff0878e84e6c4679db3880d544b402",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/ladybug.jpg",
+      "bytes": 3967,
+      "sha": "288f4b3f08f9ae801722f59d2254ad225749cc88",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/mallard.jpg",
+      "bytes": 5053,
+      "sha": "72d9a9fa4d92fb98b0d7c708b6b4b4342968d7a3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/mandarin_duck.jpg",
+      "bytes": 5962,
+      "sha": "caac7ed2a6ac91927cbe0416da9e4274872ea272",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/mantis.jpg",
+      "bytes": 3928,
+      "sha": "074d464bd7358dba8676695402e3bb9468aa46a1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/moon.jpg",
+      "bytes": 6013,
+      "sha": "c806f52194a6bc58fa6c94748c6f14941aa664c7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/owl.jpg",
+      "bytes": 6611,
+      "sha": "0a910e8a31826fcc611b60be70f0dde888454823",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/pigeon.jpg",
+      "bytes": 4741,
+      "sha": "2c8e470b7bdbcad4f6b369c26568d3dbd8050f9a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/rain.jpg",
+      "bytes": 3475,
+      "sha": "e8e3deecb2faaa055a68d063a8ecab3b72f2908a",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/rainbow.jpg",
+      "bytes": 5005,
+      "sha": "35a4eac36d8a3a8a44514224487a0c88c29867aa",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/rainbow_sky.jpg",
+      "bytes": 4479,
+      "sha": "b6cb19f7a1a5d7e2a6609111144351fb5b41b859",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/robin.jpg",
+      "bytes": 4761,
+      "sha": "7ecbda44a0d2f529726774ccd583e1cdcffe131d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/shooting_star.jpg",
+      "bytes": 3760,
+      "sha": "088eb078683f5a7e2b639aad855717630389a739",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/snow.jpg",
+      "bytes": 4169,
+      "sha": "b78f27ce01c97bad55b1cc3affb747a22f6db97f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/sparrow.jpg",
+      "bytes": 5237,
+      "sha": "3a256f5921bbaecb49f4bba85053a5553021c80b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/stag_beetle.jpg",
+      "bytes": 3665,
+      "sha": "eafc5812dcc3552cd69d65dc773e8b9b55ca19b1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/stars.jpg",
+      "bytes": 3742,
+      "sha": "cab3b544c34022ba07d79db56bb85c6cd24a32ba",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/stork.jpg",
+      "bytes": 4219,
+      "sha": "60c07a0d4752c6e22252aa64d9873886d5744d25",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/sun.jpg",
+      "bytes": 4009,
+      "sha": "65f36bb9fdc50fd74e11d2a3d3a63c0c6be4f266",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/sunrise.jpg",
+      "bytes": 4044,
+      "sha": "2efa05cee5e61c93bba46d0b0b497f064cef39f4",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/sunset.jpg",
+      "bytes": 3143,
+      "sha": "f54a8efd1dbfbf01c7f64e5a9f9be8956807878d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/swallow.jpg",
+      "bytes": 4852,
+      "sha": "334d086dedf3a50b4648c815a43a175d665d997e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/swan.jpg",
+      "bytes": 3837,
+      "sha": "d6522ea57c6c610ac1e42651fbd9ac511b200f65",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/thunder.jpg",
+      "bytes": 3784,
+      "sha": "c8c5a2f0a1a8d50a5e0735795705064916c103fa",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/sky/tit.jpg",
+      "bytes": 5260,
+      "sha": "dce47e128682cf0248bf5c2c5da752d4fd9c3940",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/wasp.jpg",
+      "bytes": 3039,
+      "sha": "7cc49b537c2d7421daa14bf5e19838ab3c17644f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/white_butterfly.jpg",
+      "bytes": 4208,
+      "sha": "554a8f31d1e36c97e7f09ab33270797194102f67",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/white_eye.jpg",
+      "bytes": 4307,
+      "sha": "50d4e4335481493cd2dfb49a05529095d7995eef",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/woodpecker.jpg",
+      "bytes": 5676,
+      "sha": "2e22858fc296df434bb6bdd27ea369a21c218b3d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sky/yellow_butterfly.jpg",
+      "bytes": 7423,
+      "sha": "9dfb898200137cfcbbb6ae30eda1503e5ddfc050",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/subtract_two_balloons.jpg",
+      "bytes": 15824,
+      "sha": "af0b1518893d3a918adc3ab9cb99964ebfa3a721",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/sunlight_plant.jpg",
+      "bytes": 16408,
+      "sha": "ada464d11be28519e3733e97ecc307263bb57b3d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/tulip.jpg",
+      "bytes": 10171,
+      "sha": "6d66f17abf96d4b9af72e546c42965b8abe763b4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/volcano.jpg",
+      "bytes": 16263,
+      "sha": "811117c85e2c671dcec3082feee19a77ddc8f121",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_airport.jpg",
+      "bytes": 12580,
+      "sha": "6a5894fb7aa885bc8f1fc906f45897daaac847d5",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_amusement_park.jpg",
+      "bytes": 12870,
+      "sha": "d673566d4a12d8da0a429853fc3b97a7f8ae00c3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_apartment.jpg",
+      "bytes": 11061,
+      "sha": "c3586189e44084c6af07720fa3103c83eaa501bc",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_aquarium.jpg",
+      "bytes": 13027,
+      "sha": "a92714e04d9f2c5e7603608d68c9955360f9c591",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_art_museum.jpg",
+      "bytes": 11498,
+      "sha": "f38882130f054aa746de31dbf9b02dd2c8ca1f11",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_bakery.jpg",
+      "bytes": 11051,
+      "sha": "841c83b39f05828e63f416f3600d944af8de8d7b",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_bookstore.jpg",
+      "bytes": 10821,
+      "sha": "c1bed642181024c5caf3ab32ce09c06d795d013f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_bus_terminal.jpg",
+      "bytes": 10432,
+      "sha": "9f16128ebf5126107a2a8497114eaa951fea2c2e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_cafe.jpg",
+      "bytes": 9191,
+      "sha": "be53c1ca61e0dddfb7da9290112e3136c6030949",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_castle.jpg",
+      "bytes": 12891,
+      "sha": "511d28b74159dbaf04375755ebf60abf284680ee",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_city_hall.jpg",
+      "bytes": 10882,
+      "sha": "49e2993c9b867aad88ede030d7472555c67b8112",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_clinic.jpg",
+      "bytes": 10211,
+      "sha": "23efe859846b1dbbfb47e4590f9a2bb41ef5048e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_clothing_store.jpg",
+      "bytes": 12076,
+      "sha": "1be995888976fdbb2df21309c72e02ad0e9f1284",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_community_center.jpg",
+      "bytes": 10060,
+      "sha": "41bb76ef53df63abfab077b5bf35620db35383c2",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_convenience_store.jpg",
+      "bytes": 9979,
+      "sha": "333ec06bc017a0a30cbe307692787b55b5da486f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_department_store.jpg",
+      "bytes": 12059,
+      "sha": "8ba75f4a322646432249377880320c23cc377730",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_electronics_store.jpg",
+      "bytes": 10442,
+      "sha": "e278d7d0b5cd70b5a088734abf6c00d3aeb82b26",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_factory.jpg",
+      "bytes": 11820,
+      "sha": "98b4de72ce137cba97cb7a23f17647ced530c67f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_fire_station.jpg",
+      "bytes": 13573,
+      "sha": "15e65f94e72a07145c4fe98fe3fd20a1fce1b3c6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_flower_shop.jpg",
+      "bytes": 13096,
+      "sha": "f4367c0352285fbd38043cb4518a9096c5fd481e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_greengrocer.jpg",
+      "bytes": 12285,
+      "sha": "ac3fd1bb9bf863636d450ca023366570cabb9f58",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_gym.jpg",
+      "bytes": 11367,
+      "sha": "e126bb58e4a888dbd9dc2929656b0b44a60fc67f",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_hospital.jpg",
+      "bytes": 10849,
+      "sha": "7276299af7d21b7aa7f4df94aec18ffdc3f6c930",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_house.jpg",
+      "bytes": 10657,
+      "sha": "731ba80212ff9b9471002a0bc4ec26389c7369a3",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_kindergarten.jpg",
+      "bytes": 13208,
+      "sha": "b4a0273cb42470d02b474b585bf6080da33c9046",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_library.jpg",
+      "bytes": 10989,
+      "sha": "b9091f887e34b30d5a6bf4542e46cf78f27655c0",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_lighthouse.jpg",
+      "bytes": 9310,
+      "sha": "8ee1c8ea9387c3768fdab0aae79b839f0a1dfcd7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_museum.jpg",
+      "bytes": 13486,
+      "sha": "b22f39e9f2320457673fda37684a907165e686ef",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_office_building.jpg",
+      "bytes": 12532,
+      "sha": "f2e7785b6fa9e8f7f89e6ab59f43c4bd0ee0eb3e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_pagoda.jpg",
+      "bytes": 8777,
+      "sha": "017e1cd818ef907bbba772589d3748dbf932495d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_park.jpg",
+      "bytes": 12292,
+      "sha": "14872efe90f4cdca692a854483b5a2fb45d48f12",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_pharmacy.jpg",
+      "bytes": 9038,
+      "sha": "17095aea7e87ae40b5e7a9d6517e0940a7a9984d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_police_box.jpg",
+      "bytes": 11579,
+      "sha": "a996edfc6c3aa6472381e75e6355c4d428b31cb0",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_post_office.jpg",
+      "bytes": 9171,
+      "sha": "6d95f87f479dfb92362c11b63a82eb7003c72f8d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_restaurant.jpg",
+      "bytes": 10096,
+      "sha": "8c464370ce848249e11a6f64a33ef7b196c7c2b9",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_school.jpg",
+      "bytes": 12109,
+      "sha": "80b7f2d75211aa5e9c737bccc7f6255f24f00a9d",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_shopping_mall.jpg",
+      "bytes": 11976,
+      "sha": "cf2a562259f712c4451b0cc4c4f503bb25a0d916",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_shrine.jpg",
+      "bytes": 9248,
+      "sha": "ab24ce86ceab9a03db5d654addf3f312d206fd5d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_stadium.jpg",
+      "bytes": 10581,
+      "sha": "578e761b0ce8c8acd961c57a82de62d57068d525",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_supermarket.jpg",
+      "bytes": 10603,
+      "sha": "a644d6429b3f394c228cf3bc757efa73d4c0623e",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_swimming_pool.jpg",
+      "bytes": 9633,
+      "sha": "77a3318aa8edb5955a386aa744c0c674abca8375",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_temple.jpg",
+      "bytes": 9574,
+      "sha": "6e2bc8414a6392ab323caf03fb8839038f2b3d05",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_tower.jpg",
+      "bytes": 8166,
+      "sha": "f1fcd8a8fb8741721d98838e515903e5db394787",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_toy_store.jpg",
+      "bytes": 12152,
+      "sha": "4faf55311814c11198aa3570438ebc4f4e209031",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_train_station.jpg",
+      "bytes": 11647,
+      "sha": "a005dc4c582b60fe88cfc2b2e14a47df7c0cd6fa",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_warehouse.jpg",
+      "bytes": 12179,
+      "sha": "94d29bb721387d7c76dc061c0f2a34c664e8c552",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_windmill.jpg",
+      "bytes": 10617,
+      "sha": "a351ec2292c0810d10f4aa1e58efa45ca6a960b1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_buildings/building_zoo.jpg",
+      "bytes": 14088,
+      "sha": "fd4104dffb45cede972af0b8214935101ca16451",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_angel.jpg",
+      "bytes": 13465,
+      "sha": "6e00a27ab4e7ce7efd55831bea908ea76a09d4d9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_angry.jpg",
+      "bytes": 13682,
+      "sha": "ad4db5c53356d3ae200d1d0032b27403022888b9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_bat.jpg",
+      "bytes": 11037,
+      "sha": "2b527afdd80a54694485c601c018127bfa430704",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_black_cat.jpg",
+      "bytes": 14648,
+      "sha": "d22024b002d3d35fe623581982b4327d8626af27",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_blue_monster.jpg",
+      "bytes": 15590,
+      "sha": "982eb82b6726eab2a53cc0559993e4a68091d4a3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_crying.jpg",
+      "bytes": 12685,
+      "sha": "3c8600152a63859ee7b49e6230ce9995fba9602d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_cyclops.jpg",
+      "bytes": 12461,
+      "sha": "4e87df9161af82e16f00668bd1884b8f5e4f0fb6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_devil.jpg",
+      "bytes": 13229,
+      "sha": "b27b07831225b2960b50f59eca6e9823a07f62a4",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_flame.jpg",
+      "bytes": 11132,
+      "sha": "b5e8fbfd78e6ad4496b515e5384042232a8f99c1",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_frankenstein.jpg",
+      "bytes": 16556,
+      "sha": "c9345a117e9c5a80cbe2eeeb83b19884c2f2e774",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_ghost_cat.jpg",
+      "bytes": 13240,
+      "sha": "5303a95336c29a811b14cab5424cbdb08990c5ee",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_grave.jpg",
+      "bytes": 14643,
+      "sha": "dc53d40e73bc9d077a6f6d6c4da83ec70ce1762a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_green_monster.jpg",
+      "bytes": 15344,
+      "sha": "8162a3077b2d503f6c48802c785b234bb942260d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_happy.jpg",
+      "bytes": 11820,
+      "sha": "ac2fc42a9391e3f88c815406b84876db33f6304f",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_haunted_house.jpg",
+      "bytes": 15726,
+      "sha": "f57c8dd348e97c8405055f9b756cf476451e3b16",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_headband.jpg",
+      "bytes": 13024,
+      "sha": "4e18c4777dc360cae18456bf5459d74a8ca3beaa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_heart.jpg",
+      "bytes": 13405,
+      "sha": "cb1380f668b3cfe9929b2ed71f0d6141297df25d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_hiding.jpg",
+      "bytes": 10601,
+      "sha": "4b261349a65f10d2b6cbf3230a4e14c9b210311b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_invisible.jpg",
+      "bytes": 10525,
+      "sha": "cce08200083922adb9aaf8736e3bc4faca4d1cb8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_lantern.jpg",
+      "bytes": 16046,
+      "sha": "11d881de9c41ca371b7d60b9096b6fe027f8be2b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_laughing.jpg",
+      "bytes": 12192,
+      "sha": "ea19d7e55cb2388b5df27ae17e45cb5861d96e64",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_mummy.jpg",
+      "bytes": 14958,
+      "sha": "fc73d12f003c2e211ad9c0cda3f8d9300c6c7fe7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_pink_monster.jpg",
+      "bytes": 14486,
+      "sha": "e0344f883c25c82bbe235a3a342960ed2506206b",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_pumpkin_candy.jpg",
+      "bytes": 16559,
+      "sha": "8ad0f27e245cb09536d83a262a8ff400a691a189",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_pumpkin_ghost.jpg",
+      "bytes": 14063,
+      "sha": "6f2fbdf66af3f0fcb5f4e48c35c4d2afc9776967",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_pumpkin_hat.jpg",
+      "bytes": 14332,
+      "sha": "3a7ce3970f1b44e38750fcdd97f6faa267e1da03",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_reaper.jpg",
+      "bytes": 15437,
+      "sha": "835347dfba45d1d65a8195da20c608cf67ea8ffb",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_sheet.jpg",
+      "bytes": 11762,
+      "sha": "554759062238b5266d0d8f4bb3dac47e5d60feee",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_skeleton.jpg",
+      "bytes": 16794,
+      "sha": "229b57d0464e481a3f169120684442b1c41fb0b7",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_sleeping.jpg",
+      "bytes": 11549,
+      "sha": "508031f891dfd3cc4b71d0260b12213466539237",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_slime.jpg",
+      "bytes": 11747,
+      "sha": "a2b7130da94880785b70efa17c3c8bc6f3a9f144",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_surprised.jpg",
+      "bytes": 10962,
+      "sha": "6dffbf47444da225b727199b4bf5894420537b2d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_tears_laugh.jpg",
+      "bytes": 12714,
+      "sha": "31550c30d6afc45d773828696b87e7bcc075a5aa",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_tongue.jpg",
+      "bytes": 13200,
+      "sha": "c9d566672794b10e0fecddf196a77dd35c37c7b6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_umbrella.jpg",
+      "bytes": 15829,
+      "sha": "6d515d282c04f7cabced043815f22f64a3f3452e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_vampire.jpg",
+      "bytes": 15594,
+      "sha": "93dcb529ddf180e1a3658fffd47f44af4f1c3198",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_witch.jpg",
+      "bytes": 15018,
+      "sha": "8d4e0c67f7a6d4078cce90c387437839d9d5248a",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_witch_broom.jpg",
+      "bytes": 17950,
+      "sha": "d8a1e5eb7996cf518031f780502b154c130c3813",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_wizard.jpg",
+      "bytes": 17813,
+      "sha": "49e34843eb6f0c84f8afe8050db7e6f7fa2dd181",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wakuwaku_ghosts/ghost_yurei.jpg",
+      "bytes": 15543,
+      "sha": "96e84db276740325c45de95c5c9b19cbfe191d6e",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wash_clothes.jpg",
+      "bytes": 67002,
+      "sha": "4899e72cc65b0ed776d1ad63b5ea17802a713e1d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/wind_pinwheel.jpg",
+      "bytes": 17860,
+      "sha": "22baa026e475ade3e517f82f9dda38952e723b53",
+      "additionalMapping": true
+    },
+    {
+      "path": "images/かわいいプリンセスのポーズ集.png",
+      "bytes": 2197256,
+      "sha": "13ad35d9d3112b65237f8e975419357cb97ebda6",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい子どもたちの毎日ステッカー集.png",
+      "bytes": 2170574,
+      "sha": "c46875475aaa0db541bbe5a597cabc4346d319b2",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい日用品と文房具のアイコンシート.png",
+      "bytes": 2040791,
+      "sha": "9fa8a0d98602dc7d38961a6e1d131233fc317a39",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい森の動物ステッカーシート.png",
+      "bytes": 1842632,
+      "sha": "3ee77fa9a96ed291b38e7f909caeb467507edb18",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい海の生き物ステッカー図鑑.png",
+      "bytes": 1800032,
+      "sha": "65bdabaa7c58846796aa83ace1018212bcf3f3d8",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい空の仲間たち図鑑.png",
+      "bytes": 1793421,
+      "sha": "94ee45b838a9b7bc4835a0750594a11d98a1d287",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい童話ロイヤルキャラクター大集合.png",
+      "bytes": 2456484,
+      "sha": "6cb02cac3bc53f7647491b9e90193c5fd01e607d",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい食べものアイコン大集合-1.png",
+      "bytes": 1756769,
+      "sha": "d5a63c9ffb76a5223fde36d3e64c253bacb7b411",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/かわいい食べ物アイコンのステッカーシート-3.png",
+      "bytes": 2028769,
+      "sha": "51110f0bed42f0ab304c3216ebbbfaed931f9f4c",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/カラフルな乗り物図鑑シート.png",
+      "bytes": 1852515,
+      "sha": "95f3c3092e01a77218b5dfa5c5f10ab8a3b3c426",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/カラフルな童話プリンセス30人のキュートなイラストシート.png",
+      "bytes": 2597301,
+      "sha": "43036de69306643a199bad1f56362311c5e5c590",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/カラフルな食べ物アイコンのシールシート-2.png",
+      "bytes": 2016537,
+      "sha": "f71e8b6c291125e2215b5748547b61ca61c036c9",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/王子さまの楽しいポーズ集.png",
+      "bytes": 2169372,
+      "sha": "3f49c0373a3b44d27a8f7a9cdd161a82aea8ade3",
+      "additionalMapping": false
+    },
+    {
+      "path": "images/男の子と女の子の表情セット.png",
+      "bytes": 2116571,
+      "sha": "afc18532f93048b2e84f751dcdb05f514df12393",
+      "additionalMapping": false
+    }
+  ]
+}
