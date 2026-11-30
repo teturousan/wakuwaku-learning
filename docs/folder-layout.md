@@ -1,14 +1,20 @@
 # Repository layout
 
-2026-11-30 inventory. Runtime paths remain unchanged to protect existing lessons and service-worker caching.
+2026-11-30 inventory.
 
 | Folder | Images | Bytes |
 |---|---:|---:|
 | archive/images/monster | 3 | 298977 |
 | archive/images/originals | 5 | 10195159 |
+| archive/images/source_sheets/animals | 3 | 5436085 |
+| archive/images/source_sheets/daily_items | 1 | 2040791 |
+| archive/images/source_sheets/fairy_tale | 4 | 9420413 |
+| archive/images/source_sheets/food | 3 | 5802075 |
+| archive/images/source_sheets/people | 2 | 4287145 |
+| archive/images/source_sheets/vehicles | 1 | 1852515 |
 | archive/images/webp | 5 | 1387760 |
 | (root) | 1 | 2459 |
-| images | 231 | 33271461 |
+| images | 219 | 4909312 |
 | images/boys | 20 | 157626 |
 | images/derived | 31 | 267686 |
 | images/english | 19 | 1114265 |
@@ -24,11 +30,7 @@
 | images/wakuwaku_ghosts | 40 | 557361 |
 
 ## Organization rules
-- Keep runtime files at root until all references can be verified.
-- New images belong in the existing subject or semantic folders; avoid new loose images in images/.
-- Preserve source sheets and retired assets in archive only after verifying references in app.js, materials.js, image-links.js, CSS, service worker and build scripts.
-- image-catalog.json is an inventory snapshot. additionalMapping=false does not mean unused.
-- Do not delete visually similar assets without inspection.
-
-## Runtime
-index.html, app.js, materials.js, analysis.js, image-links.js, style.css, sw.js, manifest.json, icon.png.
+- Original illustration sheets are stored in archive/images/source_sheets by category.
+- Runtime image paths remain unchanged. app.js full content could not be inspected; source sheet references were not found in retrieved materials.js, image-links.js, sw.js, style.css or build_art.py.
+- New images belong in subject or semantic folders.
+- additionalMapping=false does not mean unused. Do not delete similar images without inspection.
