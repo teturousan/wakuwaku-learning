@@ -276,4 +276,12 @@
   "りか・ものの しくみ:はかり は なにを する・どんな もの？": "./images/compare_weight.jpg",
   "りか・うちゅう・ちきゅう:ボール は なにを する・どんな もの？": "./images/derived/ball.jpg",
   "りか・うちゅう・ちきゅう:たいようは ほしの なかま？": "./images/sky/sun.jpg"
+,
+  "えいご・たべもの:cookie は どんな いみ？": "./images/408ef1dcb5d08b737b38.jpg",
+  "えいご・みのまわりの もの:とけい は えいごで？": "./images/math/clock.jpg",
+  "えいご・みのまわりの もの:clock は どんな いみ？": "./images/math/clock.jpg",
+  "えいご・ひと・かぞく:nose は どんな いみ？": "./images/130dd584aabac4705b3b.jpg",
+  "えいご・ばしょ:garden は どんな いみ？": "./images/2741f60c2ff48d723777.jpg",
+  "えいご・うごき:おどる は えいごで？": "./images/wakuwaku_storybook/storybook_royal_dancing.jpg",
+  "えいご・うごき:dance は どんな いみ？": "./images/wakuwaku_storybook/storybook_royal_dancing.jpg"
 };for(const questions of Object.values(window.WakuwakuMaterials||{})){if(!Array.isArray(questions))continue;for(const q of questions){if(!q.art&&Object.prototype.hasOwnProperty.call(links,q.id))q.art=links[q.id];}}})();
