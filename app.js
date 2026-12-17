@@ -235,7 +235,7 @@ for(var i=0;i<60;i++){var angle=i*Math.PI/30,major=i%5===0,r=major?44.5:46;
 var tick=el('span',null,null,face);tick.style.cssText='position:absolute;left:'+(50+r*Math.sin(angle))+'%;top:'+(50-r*Math.cos(angle))+'%;width:'+(major?'1.25%':'.55%')+';height:'+(major?'6%':'3%')+';background:'+(major?'#222':'#777')+';transform:translate(-50%,-50%) rotate('+(i*6)+'deg)'}
 for(var n=1;n<=12;n++){var rad=n*Math.PI/6;var numeral=el('span',String(n),null,face);numeral.style.cssText='position:absolute;left:'+(50+35.5*Math.sin(rad))+'%;top:'+(50-35.5*Math.cos(rad))+'%;transform:translate(-50%,-50%);font:600 clamp(16px,5vw,25px)/1 Arial,sans-serif;color:#171717;white-space:nowrap'}
 function hand(length,width,color){var e=el('span',null,null,face);e.style.cssText='position:absolute;left:50%;bottom:50%;height:'+length+'%;width:'+width+'%;background:'+color+';border-radius:2px 2px 0 0;transform-origin:50% 100%';return e}
-var short=hand(20.5,4.0,'#222'),long=hand(29.5,2.1,'#222');
+var short=hand(20.5,4.0,'#d32f2f'),long=hand(29.5,2.1,'#1565c0');
 var hub=el('span',null,null,face);hub.style.cssText='position:absolute;left:50%;top:50%;width:5%;aspect-ratio:1;border-radius:50%;background:#222;transform:translate(-50%,-50%)';
 function setTime(hour,minute){short.style.transform='translateX(-50%) rotate('+((hour%12)*30+minute/2)+'deg)';long.style.transform='translateX(-50%) rotate('+(minute*6)+'deg)'}
 setTime(h,m);return setTime}
